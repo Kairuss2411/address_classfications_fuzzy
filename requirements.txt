@@ -1,0 +1,4 @@
+# Optional but recommended for faster and better fuzzy matching
+rapidfuzz>=2.0.0
+
+# No other dependencies required; standard library is used for everything else

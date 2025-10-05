@@ -1,0 +1,539 @@
+TEXT: TT Tân Bình Huyện Yên Sơn, Tuyên Quang
+GOLD: {'province': 'Tuyên Quang', 'district': 'Yên Sơn', 'ward': 'Tân Bình'}
+PARSED: {'province': 'Tuyên Quang', 'district': 'Dĩ An', 'ward': 'Tân Bình'}
+WARD CANDS: [(0.3793103448275862, 'Tuyên Bình Tây', 'tuyen binh tay'), (0.3793103448275862, 'Tân Bình Thạnh', 'tan binh thanh'), (0.3793103448275862, 'Tân Thuận Bình', 'tan thuan binh')]
+DIST CANDS: [(0.3781818181818182, 'Tuyên Quang', 'tuyen quang'), (0.36632996632996634, 'Quang Bình', 'quang binh'), (0.3540308747855918, 'Quảng Yên', 'quang yen')]
+PROV CANDS: [(0.3781818181818182, 'Tuyên Quang', 'tuyen quang'), (0.36632996632996634, 'Quảng Bình', 'quang binh'), (0.24242424242424243, 'Quảng Ninh', 'quang ninh')]
+------------------------------------------------------------
+TEXT: 357/28,Ng-T- Thuật,P1,Q3,TP.HồChíMinh.
+GOLD: {'province': 'Hồ Chí Minh', 'district': '', 'ward': ''}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '3', 'ward': 'Thiện Thuật'}
+WARD CANDS: [(0.2875, 'Thiện Thuật', 'thien thuat'), (0.2875, 'Thuần Thiện', 'thuan thien'), (0.2853846153846154, 'Thiện Nghiệp', 'thien nghiep')]
+DIST CANDS: [(0.2532258064516129, 'Phú Thiện', 'phu thien'), (0.2418032786885246, 'Chí Linh', 'chi linh'), (0.22868852459016392, 'Chi Lăng', 'chi lang')]
+PROV CANDS: [(0.2885572139303483, 'Thừa Thiên Huế', 'thua thien hue'), (0.2583333333333333, 'Hồ Chí Minh', 'ho chi minh'), (0.12698412698412698, 'Ninh Thuận', 'ninh thuan')]
+------------------------------------------------------------
+TEXT: 284DBis Ng Văn Giáo, P3, Mỹ Tho, T.Giang.
+GOLD: {'province': 'Tiền Giang', 'district': 'Mỹ Tho', 'ward': '3'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '10', 'ward': 'Văn Giáo'}
+WARD CANDS: [(0.3412587412587412, 'Văn Tiến', 'van tien'), (0.32798573975044565, 'Mỹ Tiến', 'my tien'), (0.32798573975044565, 'Tiên Mỹ', 'tien my')]
+DIST CANDS: [(0.24493996569468268, 'Văn Giang', 'van giang'), (0.24035087719298243, 'Trần Văn Thời', 'tran van thoi'), (0.23216783216783216, 'Vạn Ninh', 'van ninh')]
+PROV CANDS: [(0.25723905723905727, 'Tiền Giang', 'tien giang'), (0.13333333333333336, 'Kiên Giang', 'kien giang'), (0.13114754098360656, 'Bà Rịa - Vũng Tàu', 'ba ria - vung tau')]
+------------------------------------------------------------
+TEXT: 59/12 Ng-B-Khiêm, Đa Kao Quận 1, TP. Hồ Chí Minh
+GOLD: {'province': 'Hồ Chí Minh', 'district': '1', 'ward': 'Đa Kao'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '1', 'ward': 'Ea Kao'}
+WARD CANDS: [(0.31471215351812365, 'Quan Hồ Thẩn', 'quan ho than'), (0.3076923076923077, 'Quán Thánh', 'quan thanh'), (0.3076923076923077, 'Minh Thạnh', 'minh thanh')]
+DIST CANDS: [(0.22365097588978186, 'Thanh Chương', 'thanh chuong'), (0.21705756929637526, 'Châu Thành A', 'chau thanh a'), (0.2153846153846154, 'Thanh Miện', 'thanh mien')]
+PROV CANDS: [(0.3904761904761905, 'Hồ Chí Minh', 'ho chi minh'), (0.2048076923076923, 'Thanh Hóa', 'thanh hoa'), (0.16972704714640202, 'Đà Nẵng', 'đa nang')]
+------------------------------------------------------------
+TEXT: T18,Cẩm Bình, Cẩm Phả, Quảng Ninh.
+GOLD: {'province': 'Quảng Ninh', 'district': 'Cẩm Phả', 'ward': 'Cẩm Bình'}
+PARSED: {'province': 'Khánh Hòa', 'district': 'Cam Ranh', 'ward': 'Cam Bình'}
+WARD CANDS: [(0.46744186046511627, 'Cẩm Quang', 'cam quang'), (0.33181818181818185, 'Quảng Minh', 'quang minh'), (0.33181818181818185, 'Minh Quang', 'minh quang')]
+DIST CANDS: [(0.33181818181818185, 'Quang Bình', 'quang binh'), (0.33181818181818185, 'Quảng Ninh', 'quang ninh'), (0.3136363636363636, 'Quảng Ngãi', 'quang ngai')]
+PROV CANDS: [(0.33181818181818185, 'Quảng Ninh', 'quang ninh'), (0.33181818181818185, 'Quảng Bình', 'quang binh'), (0.31744186046511624, 'Quảng Nam', 'quang nam')]
+------------------------------------------------------------
+TEXT: D2, Thạnh Lợi, Vĩnh Thạnh Cần Thơ
+GOLD: {'province': 'Cần Thơ', 'district': 'Vĩnh Thạnh', 'ward': 'Thạnh Lợi'}
+PARSED: {'province': 'Cần Thơ', 'district': 'Vĩnh Thạnh', 'ward': 'Thanh'}
+WARD CANDS: [(0.48794326241134756, 'Vĩnh Thanh Vân', 'vinh thanh van'), (0.486046511627907, 'Thành Vinh', 'thanh vinh'), (0.486046511627907, 'Vĩnh Thanh', 'vinh thanh')]
+DIST CANDS: [(0.486046511627907, 'Vĩnh Thạnh', 'vinh thanh'), (0.33181818181818185, 'Thuận Thành', 'thuan thanh'), (0.33181818181818185, 'Thạch Thành', 'thach thanh')]
+PROV CANDS: [(0.43999999999999995, 'Cần Thơ', 'can tho'), (0.3023809523809524, 'Thanh Hóa', 'thanh hoa'), (0.3023809523809524, 'Vĩnh Long', 'vinh long')]
+------------------------------------------------------------
+TEXT: Khu phố 4 Thị trấn, Dương Minh Châu, Tây Ninh
+GOLD: {'province': 'Tây Ninh', 'district': 'Dương Minh Châu', 'ward': ''}
+PARSED: {'province': 'Tây Ninh', 'district': 'Đông Hà', 'ward': 'Dương Minh Châu'}
+WARD CANDS: [(0.38461538461538464, 'Dương Minh Châu', 'duong minh chau'), (0.34545454545454546, 'Ninh Dương', 'ninh duong'), (0.34373626373626376, 'Nguyễn Thị Minh Khai', 'nguyen thi minh khai')]
+DIST CANDS: [(0.38461538461538464, 'Dương Minh Châu', 'duong minh chau'), (0.3207547169811321, 'Tây Ninh', 'tay ninh'), (0.24545454545454548, 'Dương Kinh', 'duong kinh')]
+PROV CANDS: [(0.3207547169811321, 'Tây Ninh', 'tay ninh'), (0.23333333333333334, 'Hải Dương', 'hai duong'), (0.2309090909090909, 'Ninh Thuận', 'ninh thuan')]
+------------------------------------------------------------
+TEXT: Phú Lộc Phú Thạnh, Phú Tân, An Giang
+GOLD: {'province': 'An Giang', 'district': 'Phú Tân', 'ward': 'Phú Thạnh'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': 'Tân Phú', 'ward': 'Phú Thạnh'}
+WARD CANDS: [(0.46, 'Lộc Giang', 'loc giang'), (0.45, 'An Phú Thuận', 'an phu thuan'), (0.4405797101449275, 'An Phú Tân', 'an phu tan')]
+DIST CANDS: [(0.43023255813953487, 'Phú Lộc', 'phu loc'), (0.41428571428571426, 'An Phú', 'an phu'), (0.3372340425531915, 'Giang Thành', 'giang thanh')]
+PROV CANDS: [(0.44545454545454544, 'An Giang', 'an giang'), (0.29545454545454547, 'Hà Giang', 'ha giang'), (0.2922222222222222, 'Hậu Giang', 'hau giang')]
+------------------------------------------------------------
+TEXT: Nam chính Tiền hải, Thái bình
+GOLD: {'province': 'Thái Bình', 'district': 'Tiền Hải', 'ward': 'Nam Chính'}
+PARSED: {'province': 'Thái Bình', 'district': 'Tiền Hải', 'ward': None}
+WARD CANDS: [(0.48947368421052634, 'Thái Bình', 'thai binh'), (0.48947368421052634, 'Nam Chính', 'nam chinh'), (0.48947368421052634, 'Bình Tiến', 'binh tien')]
+DIST CANDS: [(0.48947368421052634, 'Thái Bình', 'thai binh'), (0.3551282051282051, 'Bình Chánh', 'binh chanh'), (0.34285714285714286, 'Hàm Thuận Nam', 'ham thuan nam')]
+PROV CANDS: [(0.48947368421052634, 'Thái Bình', 'thai binh'), (0.33947368421052637, 'Ninh Bình', 'ninh binh'), (0.33461538461538465, 'Bình Thuận', 'binh thuan')]
+------------------------------------------------------------
+TEXT: Pháp Ngỡ, Vĩnh Hòa Vĩnh Lộc, Thanh Hóa
+GOLD: {'province': 'Thanh Hóa', 'district': 'Vĩnh Lộc', 'ward': 'Vĩnh Hòa'}
+PARSED: {'province': 'Thanh Hóa', 'district': 'Vĩnh Lộc', 'ward': 'Hoà Vinh'}
+WARD CANDS: [(0.4666666666666667, 'Thành Vinh', 'thanh vinh'), (0.4666666666666667, 'Vĩnh Thanh', 'vinh thanh'), (0.4666666666666667, 'Vĩnh Thanh Vân', 'vinh thanh van')]
+DIST CANDS: [(0.4666666666666667, 'Vĩnh Thạnh', 'vinh thanh'), (0.45319148936170217, 'Thạnh Hóa', 'thanh hoa'), (0.45319148936170217, 'Hòa Thành', 'hoa thanh')]
+PROV CANDS: [(0.45319148936170217, 'Thanh Hóa', 'thanh hoa'), (0.30319148936170215, 'Vĩnh Long', 'vinh long'), (0.28617021276595744, 'Khánh Hòa', 'khanh hoa')]
+------------------------------------------------------------
+TEXT: Tiểu khu 3, thị trấn Ba Hàng, huyện Phổ Yên, tỉnh Thái Nguyên.
+GOLD: {'province': '', 'district': '', 'ward': ''}
+PARSED: {'province': 'Thái Nguyên', 'district': 'Phổ Yên', 'ward': 'Ba Hàng'}
+WARD CANDS: [(0.2763157894736842, 'Thải Giàng Phố', 'thai giang pho'), (0.2411594202898551, 'Ba Tiêu', 'ba tieu'), (0.2308441558441559, 'Trần Nguyên Hãn', 'tran nguyen han')]
+DIST CANDS: [(0.20054794520547947, 'Thái Nguyên', 'thai nguyen'), (0.18310810810810813, 'Hai Bà Trưng', 'hai ba trung'), (0.1816666666666667, 'Trần Văn Thời', 'tran van thoi')]
+PROV CANDS: [(0.20054794520547947, 'Thái Nguyên', 'thai nguyen'), (0.17805907172995783, 'Bà Rịa - Vũng Tàu', 'ba ria - vung tau'), (0.17014084507042254, 'Thái Bình', 'thai binh')]
+------------------------------------------------------------
+TEXT: Hoằng Anh Thành phố Thanh Hóa, Thanh Hóa
+GOLD: {'province': 'Thanh Hóa', 'district': 'Thanh Hóa', 'ward': 'Hoằng Anh'}
+PARSED: {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Phổ Thạnh'}
+WARD CANDS: [(0.4725490196078431, 'Hoằng Thanh', 'hoang thanh'), (0.4628930817610063, 'Tân Hòa Thành', 'tan hoa thanh'), (0.45925925925925926, 'Hoàng Hoa Thám', 'hoang hoa tham')]
+DIST CANDS: [(0.44693877551020406, 'Thạnh Hóa', 'thanh hoa'), (0.44693877551020406, 'Hoằng Hóa', 'hoang hoa'), (0.44693877551020406, 'Hòa Thành', 'hoa thanh')]
+PROV CANDS: [(0.44693877551020406, 'Thanh Hóa', 'thanh hoa'), (0.2806122448979592, 'Khánh Hòa', 'khanh hoa'), (0.25, 'Hoà Bình', 'hoa binh')]
+------------------------------------------------------------
+TEXT: KP 1B, P.An Phú, TX.Thuận An, Bình Dương
+GOLD: {'province': 'Bình Dương', 'district': 'Thuận An', 'ward': 'An Phú'}
+PARSED: {'province': 'Bình Dương', 'district': 'Thuận An', 'ward': None}
+WARD CANDS: [(0.3585326953748006, 'Bình Dương', 'binh duong'), (0.29047619047619044, 'Bình Phong Thạnh', 'binh phong thanh'), (0.2892307692307693, 'Khánh Bình Tây Bắc', 'khanh binh tay bac')]
+DIST CANDS: [(0.24702194357366775, 'Tương Dương', 'tuong duong'), (0.23766233766233763, 'Hải Dương', 'hai duong'), (0.2354066985645933, 'Bình Giang', 'binh giang')]
+PROV CANDS: [(0.3585326953748006, 'Bình Dương', 'binh duong'), (0.24944178628389152, 'Bình Thuận', 'binh thuan'), (0.23766233766233763, 'Hải Dương', 'hai duong')]
+------------------------------------------------------------
+TEXT: TT. Phù Mỹ Phù Mỹ, Bình Định
+GOLD: {'province': 'Bình Định', 'district': 'Phù Mỹ', 'ward': 'Phù Mỹ'}
+PARSED: {'province': 'Bình Định', 'district': 'Phú Mỹ', 'ward': 'Trần Phú'}
+WARD CANDS: [(0.44869565217391305, 'Bình Tân Phú', 'binh tan phu'), (0.43410852713178294, 'Bình Định', 'binh đinh'), (0.43410852713178294, 'Định Bình', 'đinh binh')]
+DIST CANDS: [(0.41904761904761906, 'Phú Bình', 'phu binh'), (0.3866666666666667, 'Phú Mỹ', 'phu my'), (0.3151515151515152, 'Bình Thạnh', 'binh thanh')]
+PROV CANDS: [(0.43410852713178294, 'Bình Định', 'binh đinh'), (0.30077519379844964, 'Thái Bình', 'thai binh'), (0.30077519379844964, 'Ninh Bình', 'ninh binh')]
+------------------------------------------------------------
+TEXT: 154/4/81 Nguyễn - Phúc Chu, P15, TB, TP. Hồ Chí Minh
+GOLD: {'province': '', 'district': '', 'ward': ''}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '1', 'ward': 'Phúc Chu'}
+WARD CANDS: [(0.3221518987341772, 'Nguyễn Thị Minh Khai', 'nguyen thi minh khai'), (0.3066398390342052, 'Thanh Nguyên', 'thanh nguyen'), (0.29714285714285715, 'Nguyễn Phúc', 'nguyen phuc')]
+DIST CANDS: [(0.22092555331991953, 'Thanh Chương', 'thanh chuong'), (0.20165631469979295, 'Thanh Miện', 'thanh mien'), (0.20165631469979295, 'Chơn Thành', 'chon thanh')]
+PROV CANDS: [(0.3657142857142857, 'Hồ Chí Minh', 'ho chi minh'), (0.19999999999999998, 'Thái Nguyên', 'thai nguyen'), (0.17983193277310927, 'Thanh Hóa', 'thanh hoa')]
+------------------------------------------------------------
+TEXT: Tổ 8, Ấp An Bình Minh Hòa, Châu Thành, Kiên Giang
+GOLD: {'province': 'Kiên Giang', 'district': 'Châu Thành', 'ward': 'Minh Hòa'}
+PARSED: {'province': 'Hà Nội', 'district': 'Thanh Oai', 'ward': 'Bình Minh'}
+WARD CANDS: [(0.3214285714285714, 'Dương Minh Châu', 'duong minh chau'), (0.32020860495436765, 'Châu Giang', 'chau giang'), (0.32020860495436765, 'Kiến Giang', 'kien giang')]
+DIST CANDS: [(0.3214285714285714, 'Dương Minh Châu', 'duong minh chau'), (0.32020860495436765, 'Bình Giang', 'binh giang'), (0.30875331564986735, 'Bình Minh', 'binh minh')]
+PROV CANDS: [(0.32020860495436765, 'Kiên Giang', 'kien giang'), (0.2968960863697706, 'An Giang', 'an giang'), (0.2323809523809524, 'Hồ Chí Minh', 'ho chi minh')]
+------------------------------------------------------------
+TEXT: Phường Định Công, Quận Hoàng Mai, Thành phố Hà Nội
+GOLD: {'province': 'Hà Nội', 'district': 'Hoàng Mai', 'ward': 'Định Công'}
+PARSED: {'province': 'Hà Nội', 'district': 'Hoàng Mai', 'ward': 'Phương Định'}
+WARD CANDS: [(0.3548387096774194, 'Hoằng Phượng', 'hoang phuong'), (0.3548387096774194, 'Phương Thạnh', 'phuong thanh'), (0.34426229508196715, 'Phương Định', 'phuong đinh')]
+DIST CANDS: [(0.3220338983050847, 'Định Quán', 'đinh quan'), (0.31034482758620685, 'Thanh Hà', 'thanh ha'), (0.25483870967741934, 'Thanh Chương', 'thanh chuong')]
+PROV CANDS: [(0.2857142857142857, 'Hà Nội', 'ha noi'), (0.22203389830508474, 'Thanh Hóa', 'thanh hoa'), (0.21034482758620687, 'Nam Định', 'nam đinh')]
+------------------------------------------------------------
+TEXT: Đức Long TP. Phan Thiết, Bình Thuận
+GOLD: {'province': 'Bình Thuận', 'district': 'Phan Thiết', 'ward': 'Đức Long'}
+PARSED: {'province': 'Bình Thuận', 'district': 'Phan Thiết', 'ward': 'Long Thạnh'}
+WARD CANDS: [(0.42507836990595604, 'Thanh Bình Thịnh', 'thanh binh thinh'), (0.42507836990595604, 'Thạnh Thới Thuận', 'thanh thoi thuan'), (0.4181818181818182, 'Tân Thuận Bình', 'tan thuan binh')]
+DIST CANDS: [(0.4060377358490566, 'Thuận Thành', 'thuan thanh'), (0.39384615384615385, 'Long Thành', 'long thanh'), (0.39384615384615385, 'Bình Thạnh', 'binh thanh')]
+PROV CANDS: [(0.39384615384615385, 'Bình Thuận', 'binh thuan'), (0.2611764705882353, 'Thái Bình', 'thai binh'), (0.2611764705882353, 'Thanh Hóa', 'thanh hoa')]
+------------------------------------------------------------
+TEXT: Tổ 1, Phú trung P.An Lộc, TX.Bình Long, Bình Phước
+GOLD: {'province': 'Bình Phước', 'district': 'Bình Long', 'ward': 'An Lộc'}
+PARSED: {'province': 'Bình Phước', 'district': 'Bình Long', 'ward': 'Phú Trung'}
+WARD CANDS: [(0.335812133072407, 'Bình Thạnh Trung', 'binh thanh trung'), (0.3291750503018108, 'Bình Hòa Trung', 'binh hoa trung'), (0.32698412698412693, 'Thái Bình Trung', 'thai binh trung')]
+DIST CANDS: [(0.2830769230769231, 'Phú Bình', 'phu binh'), (0.21325051759834368, 'Hai Bà Trưng', 'hai ba trung'), (0.2117106773823192, 'Phước Long', 'phuoc long')]
+PROV CANDS: [(0.3040183696900115, 'Bình Phước', 'binh phuoc'), (0.2117106773823192, 'Bình Thuận', 'binh thuan'), (0.20139860139860138, 'Thái Bình', 'thai binh')]
+------------------------------------------------------------
+TEXT: Thái Hòa Huyện Thái Thụy, Thái Bình
+GOLD: {'province': 'Thái Bình', 'district': 'Thái Thụy', 'ward': 'Thái Hòa'}
+PARSED: {'province': 'Hà Nội', 'district': 'Ba Vì', 'ward': 'Thái Hòa'}
+WARD CANDS: [(0.5196078431372549, 'Nguyễn Thái Bình', 'nguyen thai binh'), (0.5122448979591836, 'Hòa Bình Thạnh', 'hoa binh thanh'), (0.5064935064935064, 'Thái Bình', 'thai binh')]
+DIST CANDS: [(0.5064935064935064, 'Thái Bình', 'thai binh'), (0.4916943521594684, 'Hoà Bình', 'hoa binh'), (0.4916943521594684, 'Thái Hoà', 'thai hoa')]
+PROV CANDS: [(0.5064935064935064, 'Thái Bình', 'thai binh'), (0.4916943521594684, 'Hoà Bình', 'hoa binh'), (0.34534161490683224, 'Thái Nguyên', 'thai nguyen')]
+------------------------------------------------------------
+TEXT: T. Phước Trạch 2 Ea Phê, Krông Păc, Đắk Lắk
+GOLD: {'province': 'Đắk Lắk', 'district': 'Krông Pắc', 'ward': 'Ea Phê'}
+PARSED: {'province': 'Đắk Lắk', 'district': 'Krông Pắc', 'ward': 'Phước Trạch'}
+WARD CANDS: [(0.362962962962963, 'Phước Trạch', 'phuoc trach'), (0.3384615384615385, 'Đăk Krong', 'đak krong'), (0.3249662618083671, 'Thường Phước 2', 'thuong phuoc 2')]
+DIST CANDS: [(0.23846153846153845, 'Krông Pắc', 'krong pac'), (0.2358490566037736, 'Phước Long', 'phuoc long'), (0.2358490566037736, 'Nhơn Trạch', 'nhon trach')]
+PROV CANDS: [(0.312, 'Đắk Lắk', 'đak lak'), (0.22075471698113208, 'Bình Phước', 'binh phuoc'), (0.20980392156862746, 'Đắk Nông', 'đak nong')]
+------------------------------------------------------------
+TEXT: 489/24A/18 Huỳnh Văn Bánh Phường 13, Phú Nhuận, TP. Hồ Chí Minh
+GOLD: {'province': 'Hồ Chí Minh', 'district': 'Phú Nhuận', 'ward': '13'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '8', 'ward': 'Phú Nhuận'}
+WARD CANDS: [(0.2802325581395349, 'Nguyễn Văn Thảnh', 'nguyen van thanh'), (0.27707317073170734, 'Phương Thạnh', 'phuong thanh'), (0.268641975308642, 'Minh Phượng', 'minh phuong')]
+DIST CANDS: [(0.25113924050632913, 'Thạnh Phú', 'thanh phu'), (0.2231578947368421, 'Vân Hồ', 'van ho'), (0.19707317073170733, 'Thanh Chương', 'thanh chuong')]
+PROV CANDS: [(0.3336419753086419, 'Hồ Chí Minh', 'ho chi minh'), (0.17113924050632912, 'Thanh Hóa', 'thanh hoa'), (0.14233766233766237, 'Phú Thọ', 'phu tho')]
+------------------------------------------------------------
+TEXT: 285 B/1A Bình Gĩa Phường 8,Vũng Tàu,Bà Rịa - Vũng Tàu
+GOLD: {'province': 'Bà Rịa - Vũng Tàu', 'district': 'Vũng Tàu', 'ward': '8'}
+PARSED: {'province': 'Bà Rịa - Vũng Tàu', 'district': 'Ba Đình', 'ward': None}
+WARD CANDS: [(0.32211538461538464, 'Phương Bình', 'phuong binh'), (0.3115995115995116, 'Gia Phương', 'gia phuong'), (0.28953341740226984, 'Bình Giã', 'binh gia')]
+DIST CANDS: [(0.28953341740226984, 'Bình Gia', 'binh gia'), (0.28953341740226984, 'Gia Bình', 'gia binh'), (0.28953341740226984, 'Vũng Tàu', 'vung tau')]
+PROV CANDS: [(0.49428571428571433, 'Bà Rịa - Vũng Tàu', 'ba ria - vung tau'), (0.20659340659340658, 'Quảng Bình', 'quang binh'), (0.20659340659340658, 'Bình Thuận', 'binh thuan')]
+------------------------------------------------------------
+TEXT: Thới Hòa A Thị trấn Cờ Đỏ, Cờ Đỏ, Cần Thơ
+GOLD: {'province': 'Cần Thơ', 'district': 'Cờ Đỏ', 'ward': 'Cờ Đỏ'}
+PARSED: {'province': 'Cần Thơ', 'district': 'Cờ Đỏ', 'ward': 'Thới Hòa'}
+WARD CANDS: [(0.36392572944297086, 'Thường Thới Hậu A', 'thuong thoi hau a'), (0.36218181818181816, 'Trần Thới', 'tran thoi'), (0.3509433962264151, 'Hòa Thọ Đông', 'hoa tho đong')]
+DIST CANDS: [(0.34814814814814815, 'Trần Văn Thời', 'tran van thoi'), (0.2509433962264151, 'Châu Thành A', 'chau thanh a'), (0.23709090909090907, 'Thạnh Hóa', 'thanh hoa')]
+PROV CANDS: [(0.33484848484848484, 'Cần Thơ', 'can tho'), (0.23709090909090907, 'Thanh Hóa', 'thanh hoa'), (0.22109090909090912, 'Khánh Hòa', 'khanh hoa')]
+------------------------------------------------------------
+TEXT: Xã Tân Bình Huyện Như Xuân, Thanh Hoá
+GOLD: {'province': 'Thanh Hóa', 'district': 'Như Xuân', 'ward': 'Tân Bình'}
+PARSED: {'province': 'Thanh Hóa', 'district': 'Dĩ An', 'ward': 'Tân Bình'}
+WARD CANDS: [(0.5468805704099822, 'Tân Bình Thạnh', 'tan binh thanh'), (0.5468805704099822, 'Tân Thành Bình', 'tan thanh binh'), (0.5468805704099822, 'Hòa Bình Thạnh', 'hoa binh thanh')]
+DIST CANDS: [(0.4102127659574468, 'Bình Thạnh', 'binh thanh'), (0.4102127659574468, 'Thanh Bình', 'thanh binh'), (0.39652173913043476, 'Thạnh Hóa', 'thanh hoa')]
+PROV CANDS: [(0.39652173913043476, 'Thanh Hóa', 'thanh hoa'), (0.38222222222222224, 'Hoà Bình', 'hoa binh'), (0.2902127659574468, 'Bình Thuận', 'binh thuan')]
+------------------------------------------------------------
+TEXT: 55/30 Nguyễn - Thượng Hiền,P5,BT, TP. Hồ Chí Minh
+GOLD: {'province': 'Hồ Chí Minh', 'district': 'Bình Thạnh', 'ward': '5'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': 'Bình Thạnh', 'ward': 'Thượng Hiền'}
+WARD CANDS: [(0.350375939849624, 'Nguyễn Thị Minh Khai', 'nguyen thi minh khai'), (0.3411764705882353, 'Thường Thạnh', 'thuong thanh'), (0.3411764705882353, 'Thanh Nguyên', 'thanh nguyen')]
+DIST CANDS: [(0.31215161649944256, 'U Minh Thượng', 'u minh thuong'), (0.23134328358208955, 'Nguyên Bình', 'nguyen binh'), (0.22941176470588232, 'Thanh Chương', 'thanh chuong')]
+PROV CANDS: [(0.4082663605051665, 'Hồ Chí Minh', 'ho chi minh'), (0.21940298507462686, 'Thái Nguyên', 'thai nguyen'), (0.21150684931506847, 'Bà Rịa - Vũng Tàu', 'ba ria - vung tau')]
+------------------------------------------------------------
+TEXT: 290 Tùng Thiện- Vương,P.13, Quận 8, TP. Hồ Chí Minh.
+GOLD: {'province': 'Hồ Chí Minh', 'district': '8', 'ward': '13'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '8', 'ward': None}
+WARD CANDS: [(0.2994285714285714, 'Quan Hồ Thẩn', 'quan ho than'), (0.29420442571127503, 'Quán Thánh', 'quan thanh'), (0.29420442571127503, 'Thanh Tùng', 'thanh tung')]
+DIST CANDS: [(0.20189673340358272, 'Chơn Thành', 'chon thanh'), (0.20041580041580043, 'Thuận Thành', 'thuan thanh'), (0.198974358974359, 'Thanh Chương', 'thanh chuong')]
+PROV CANDS: [(0.2903474903474903, 'Hồ Chí Minh', 'ho chi minh'), (0.19230769230769232, 'Thanh Hóa', 'thanh hoa'), (0.12999999999999998, 'Bà Rịa - Vũng Tàu', 'ba ria - vung tau')]
+------------------------------------------------------------
+TEXT: 8 Trịnh Văn Cấn P.C-Ô-Lãnh, Q.1, TP. Hồ Chí Minh
+GOLD: {'province': 'Hồ Chí Minh', 'district': '1', 'ward': ''}
+PARSED: {'province': 'Hồ Chí Minh', 'district': 'Thanh Xuân', 'ward': 'Thanh'}
+WARD CANDS: [(0.3168831168831169, 'Nguyễn Văn Thảnh', 'nguyen van thanh'), (0.29729144095341276, 'Minh Thạnh', 'minh thanh'), (0.29729144095341276, 'Thành Minh', 'thanh minh')]
+DIST CANDS: [(0.2562571756601607, 'Vân Hồ', 'van ho'), (0.2238145416227608, 'Thanh Chương', 'thanh chuong'), (0.2172211350293542, 'Châu Thành A', 'chau thanh a')]
+PROV CANDS: [(0.37936507936507935, 'Hồ Chí Minh', 'ho chi minh'), (0.19516483516483518, 'Thanh Hóa', 'thanh hoa'), (0.16289592760181, 'Cần Thơ', 'can tho')]
+------------------------------------------------------------
+TEXT: Thái Hòa, Hợp Đồng Chương Mỹ, Hà Nội
+GOLD: {'province': 'Hà Nội', 'district': 'Chương Mỹ', 'ward': 'Hợp Đồng'}
+PARSED: {'province': 'Hà Nội', 'district': 'Ba Vì', 'ward': 'Thái Hòa'}
+WARD CANDS: [(0.44218181818181823, 'Hồng Thái Đông', 'hong thai đong'), (0.4181818181818182, 'An Thái Đông', 'an thai đong'), (0.4, 'Đông Thái', 'đong thai')]
+DIST CANDS: [(0.37023255813953493, 'Hà Đông', 'ha đong'), (0.37023255813953493, 'Đông Hà', 'đong ha'), (0.30333333333333334, 'Thanh Chương', 'thanh chuong')]
+PROV CANDS: [(0.35428571428571426, 'Hà Nội', 'ha noi'), (0.2731914893617021, 'Thái Nguyên', 'thai nguyen'), (0.2654545454545455, 'Đồng Nai', 'đong nai')]
+------------------------------------------------------------
+TEXT: Thôn Yến Thạch Xá- Thạch Thất-Hà Nội
+GOLD: {'province': 'Hà Nội', 'district': 'Thạch Thất', 'ward': 'Thạch Xá'}
+PARSED: {'province': 'Hà Nội', 'district': 'Thạch Thất', 'ward': 'Yên Thạch'}
+WARD CANDS: [(0.46, 'Thạch Yên', 'thach yen'), (0.46, 'Yên Thạch', 'yen thach'), (0.44545454545454544, 'Nội Thôn', 'noi thon')]
+DIST CANDS: [(0.3239130434782609, 'Thạch Thất', 'thach that'), (0.3202127659574468, 'Thạch Thành', 'thach thanh'), (0.29545454545454547, 'Thạch Hà', 'thach ha')]
+PROV CANDS: [(0.2590909090909091, 'Hưng Yên', 'hung yen'), (0.24302325581395348, 'Yên Bái', 'yen bai'), (0.24302325581395348, 'Phú Yên', 'phu yen')]
+------------------------------------------------------------
+TEXT: Khu phố Nam Tân, TT Thuận Nam, Hàm Thuận Bắc, Bình Thuận.
+GOLD: {'province': '', 'district': '', 'ward': ''}
+PARSED: {'province': 'Bình Thuận', 'district': 'Hàm Thuận Bắc', 'ward': 'Thuận Nam'}
+WARD CANDS: [(0.3054545454545455, 'Tân Thuận Bình', 'tan thuan binh'), (0.2863157894736842, 'Bình Định Nam', 'binh đinh nam'), (0.2863157894736842, 'Vĩnh Bình Nam', 'vinh binh nam')]
+DIST CANDS: [(0.37684210526315787, 'Hàm Thuận Nam', 'ham thuan nam'), (0.29684210526315785, 'Hàm Thuận Bắc', 'ham thuan bac'), (0.2714285714285714, 'Thuận Nam', 'thuan nam')]
+PROV CANDS: [(0.2810176125244618, 'Bình Thuận', 'binh thuan'), (0.1953033268101761, 'Ninh Thuận', 'ninh thuan'), (0.18571428571428572, 'Ninh Bình', 'ninh binh')]
+------------------------------------------------------------
+TEXT: Sơn Hà Nho Quan, Ninh Bình
+GOLD: {'province': 'Ninh Bình', 'district': 'Nho Quan', 'ward': 'Sơn Hà'}
+PARSED: {'province': 'Ninh Bình', 'district': 'Nho Quan', 'ward': None}
+WARD CANDS: [(0.5057142857142857, 'Ninh Bình', 'ninh binh'), (0.5057142857142857, 'Bình Ninh', 'binh ninh'), (0.48823529411764705, 'Sơn Bình', 'son binh')]
+DIST CANDS: [(0.5057142857142857, 'Ninh Bình', 'ninh binh'), (0.48823529411764705, 'Bình Sơn', 'binh son'), (0.48823529411764705, 'Ninh Sơn', 'ninh son')]
+PROV CANDS: [(0.5057142857142857, 'Ninh Bình', 'ninh binh'), (0.35, 'Quảng Ninh', 'quang ninh'), (0.35, 'Quảng Bình', 'quang binh')]
+------------------------------------------------------------
+TEXT: 3/107 Ngõ Quỳnh Thanh Nhàn, Hai Bà Trưng, Hà Nội
+GOLD: {'province': 'Hà Nội', 'district': 'Hai Bà Trưng', 'ward': 'Thanh Nhàn'}
+PARSED: {'province': 'Hà Nội', 'district': 'Hai Bà Trưng', 'ward': 'Quỳnh Thanh'}
+WARD CANDS: [(0.3523573200992556, 'Trần Thành Ngọ', 'tran thanh ngo'), (0.34915254237288135, 'Quỳnh Thanh', 'quynh thanh'), (0.34461538461538466, 'Hai Bà Trưng', 'hai ba trung')]
+DIST CANDS: [(0.34461538461538466, 'Hai Bà Trưng', 'hai ba trung'), (0.3142857142857143, 'Thanh Ba', 'thanh ba'), (0.3142857142857143, 'Thanh Hà', 'thanh ha')]
+PROV CANDS: [(0.28888888888888886, 'Hà Nội', 'ha noi'), (0.24000000000000005, 'Bà Rịa - Vũng Tàu', 'ba ria - vung tau'), (0.2263157894736842, 'Thanh Hóa', 'thanh hoa')]
+------------------------------------------------------------
+TEXT: Cụm 5, Ngọc Tảo, Phúc Thọ Hà Nội
+GOLD: {'province': 'Hà Nội', 'district': 'Phúc Thọ', 'ward': 'Ngọc Tảo'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': 'Bình Thạnh', 'ward': 'Phúc Thọ'}
+WARD CANDS: [(0.4, 'Phúc Thọ', 'phuc tho'), (0.4, 'Thọ Ngọc', 'tho ngoc'), (0.38358974358974357, 'Ngọc Hà', 'ngoc ha')]
+DIST CANDS: [(0.4, 'Phúc Thọ', 'phuc tho'), (0.2635897435897436, 'Phú Thọ', 'phu tho'), (0.25658536585365854, 'Phong Thổ', 'phong tho')]
+PROV CANDS: [(0.3663157894736842, 'Hà Nội', 'ha noi'), (0.2635897435897436, 'Phú Thọ', 'phu tho'), (0.2635897435897436, 'Cần Thơ', 'can tho')]
+------------------------------------------------------------
+TEXT: Hoằng Minh, Hoằng Hóa Thanh Hóa
+GOLD: {'province': 'Thanh Hóa', 'district': 'Hoằng Hóa', 'ward': 'Hoằng Minh'}
+PARSED: {'province': 'Thanh Hóa', 'district': 'Hoằng Hóa', 'ward': None}
+WARD CANDS: [(0.6095238095238096, 'Hoằng Thanh', 'hoang thanh'), (0.58, 'Thạnh Hoà', 'thanh hoa'), (0.58, 'Hoàng Hoa', 'hoang hoa')]
+DIST CANDS: [(0.58, 'Thạnh Hóa', 'thanh hoa'), (0.58, 'Hoằng Hóa', 'hoang hoa'), (0.58, 'Hòa Thành', 'hoa thanh')]
+PROV CANDS: [(0.58, 'Thanh Hóa', 'thanh hoa'), (0.36, 'Khánh Hòa', 'khanh hoa'), (0.32307692307692304, 'Hoà Bình', 'hoa binh')]
+------------------------------------------------------------
+TEXT: Châu Thạnh Châu Phú A, Châu Đốc, An Giang
+GOLD: {'province': 'An Giang', 'district': 'Châu Đốc', 'ward': 'Châu Phú A'}
+PARSED: {'province': 'An Giang', 'district': 'Châu Đốc', 'ward': 'Thanh Châu'}
+WARD CANDS: [(0.4358974358974359, 'Thanh Giang', 'thanh giang'), (0.42352941176470593, 'Thanh Châu', 'thanh chau'), (0.42352941176470593, 'Châu Giang', 'chau giang')]
+DIST CANDS: [(0.4358974358974359, 'Giang Thành', 'giang thanh'), (0.42352941176470593, 'Châu Thành', 'chau thanh'), (0.4211320754716982, 'Châu Thành A', 'chau thanh a')]
+PROV CANDS: [(0.39727891156462586, 'An Giang', 'an giang'), (0.2639455782312925, 'Hà Giang', 'ha giang'), (0.2613333333333333, 'Bắc Giang', 'bac giang')]
+------------------------------------------------------------
+TEXT: Liên Bình, Hải Bình Tĩnh Gia, Thanh Hóa
+GOLD: {'province': 'Thanh Hóa', 'district': 'Tĩnh Gia', 'ward': 'Hải Bình'}
+PARSED: {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Bình Tịnh'}
+WARD CANDS: [(0.5385934819897084, 'Hòa Bình Thạnh', 'hoa binh thanh'), (0.43636363636363634, 'Thanh Bình Thịnh', 'thanh binh thinh'), (0.42181818181818176, 'Bình Phong Thạnh', 'binh phong thanh')]
+DIST CANDS: [(0.403265306122449, 'Bình Thạnh', 'binh thanh'), (0.403265306122449, 'Thanh Bình', 'thanh binh'), (0.39, 'Thạnh Hóa', 'thanh hoa')]
+PROV CANDS: [(0.39, 'Thanh Hóa', 'thanh hoa'), (0.37617021276595747, 'Hoà Bình', 'hoa binh'), (0.27, 'Thái Bình', 'thai binh')]
+------------------------------------------------------------
+TEXT: 02 Tú Xương, Đông Thọ Thành phố Thanh Hóa, Thanh Hóa
+GOLD: {'province': 'Thanh Hóa', 'district': 'Thanh Hóa', 'ward': 'Đông Thọ'}
+PARSED: {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Tư'}
+WARD CANDS: [(0.45, 'Hòa Thọ Đông', 'hoa tho đong'), (0.3764705882352941, 'Trung Thành Đông', 'trung thanh đong'), (0.3764705882352941, 'Phong Thạnh Đông', 'phong thanh đong')]
+DIST CANDS: [(0.3362146050670641, 'Thạnh Hóa', 'thanh hoa'), (0.3362146050670641, 'Hòa Thành', 'hoa thanh'), (0.32484848484848483, 'Đông Hòa', 'đong hoa')]
+PROV CANDS: [(0.3362146050670641, 'Thanh Hóa', 'thanh hoa'), (0.21400894187779432, 'Khánh Hòa', 'khanh hoa'), (0.21400894187779432, 'Đồng Tháp', 'đong thap')]
+------------------------------------------------------------
+TEXT: Tân Trung Tân Thành, Tân Châu, Tây Ninh
+GOLD: {'province': 'Tây Ninh', 'district': 'Tân Châu', 'ward': 'Tân Thành'}
+PARSED: {'province': 'Tây Ninh', 'district': 'Lạng Giang', 'ward': 'Tân Thanh'}
+WARD CANDS: [(0.48888888888888893, 'Trung Thành Tây', 'trung thanh tay'), (0.4740740740740741, 'Tân Khánh Trung', 'tan khanh trung'), (0.4666666666666667, 'Tân Thanh Tây', 'tan thanh tay')]
+DIST CANDS: [(0.43617021276595747, 'Tây Ninh', 'tay ninh'), (0.31000000000000005, 'Trùng Khánh', 'trung khanh'), (0.30000000000000004, 'Tân Thạnh', 'tan thanh')]
+PROV CANDS: [(0.43617021276595747, 'Tây Ninh', 'tay ninh'), (0.2969387755102041, 'Ninh Thuận', 'ninh thuan'), (0.2806122448979592, 'Quảng Ninh', 'quang ninh')]
+------------------------------------------------------------
+TEXT: Hà Tân Hưng Hà, Tân Hưng, Long An
+GOLD: {'province': 'Long An', 'district': 'Tân Hưng', 'ward': 'Hưng Hà'}
+PARSED: {'province': 'Long An', 'district': 'Tân Hưng', 'ward': None}
+WARD CANDS: [(0.44425531914893623, 'Tân Hưng Thuận', 'tan hung thuan'), (0.44425531914893623, 'Phước Tân Hưng', 'phuoc tan hung'), (0.44425531914893623, 'Tân Phước Hưng', 'tan phuoc hung')]
+DIST CANDS: [(0.42276422764227645, 'Tân Hưng', 'tan hung'), (0.4066666666666666, 'Hạ Long', 'ha long'), (0.4066666666666666, 'Hưng Hà', 'hung ha')]
+PROV CANDS: [(0.4066666666666666, 'Long An', 'long an'), (0.25333333333333335, 'Nghệ An', 'nghe an'), (0.25040650406504067, 'Hà Giang', 'ha giang')]
+------------------------------------------------------------
+TEXT: Ngọc Chi, Vĩnh Ngọc Đông Anh, Hà Nội
+GOLD: {'province': 'Hà Nội', 'district': 'Đông Anh', 'ward': 'Vĩnh Ngọc'}
+PARSED: {'province': 'Hà Nội', 'district': 'Đông Anh', 'ward': 'Ngọc Đông'}
+WARD CANDS: [(0.45224489795918366, 'Vĩnh Hội Đông', 'vinh hoi đong'), (0.44392156862745097, 'Phước Vĩnh Đông', 'phuoc vinh đong'), (0.44392156862745097, 'Thanh Vĩnh Đông', 'thanh vinh đong')]
+DIST CANDS: [(0.39689922480620154, 'Hà Đông', 'ha đong'), (0.39689922480620154, 'Đông Hà', 'đong ha'), (0.30333333333333334, 'Gò Công Đông', 'go cong đong')]
+PROV CANDS: [(0.38095238095238093, 'Hà Nội', 'ha noi'), (0.2787878787878788, 'Đồng Nai', 'đong nai'), (0.27555555555555555, 'Vĩnh Long', 'vinh long')]
+------------------------------------------------------------
+TEXT: 55/21/1 Khu phố 2, Thới An Quận 12, TP. Hồ Chí Minh
+GOLD: {'province': 'Hồ Chí Minh', 'district': '12', 'ward': 'Thới An'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '12', 'ward': None}
+WARD CANDS: [(0.3714788732394366, 'Thạnh Thới An', 'thanh thoi an'), (0.28714285714285714, 'Quan Hồ Thẩn', 'quan ho than'), (0.28714285714285714, 'Thành Thới A', 'thanh thoi a')]
+DIST CANDS: [(0.24615384615384617, 'An Minh', 'an minh'), (0.20571428571428574, 'Thanh Chương', 'thanh chuong'), (0.20071428571428573, 'Châu Thành A', 'chau thanh a')]
+PROV CANDS: [(0.3525362318840579, 'Hồ Chí Minh', 'ho chi minh'), (0.1874626865671642, 'Thanh Hóa', 'thanh hoa'), (0.1527272727272727, 'An Giang', 'an giang')]
+------------------------------------------------------------
+TEXT: - Khu B Chu Hoà, Việt HhiPhú Thọ
+GOLD: {'province': '', 'district': '', 'ward': ''}
+PARSED: {'province': 'Phú Thọ', 'district': 'Phú Thọ', 'ward': 'Chu Hóa'}
+WARD CANDS: [(0.35151515151515156, 'Mong Thọ B', 'mong tho b'), (0.2951374207188161, 'Phú Thọ Hòa', 'phu tho hoa'), (0.29090909090909095, 'Thành Thới B', 'thanh thoi b')]
+DIST CANDS: [(0.2635897435897436, 'Phú Thọ', 'phu tho'), (0.2635897435897436, 'Chư Păh', 'chu pah'), (0.2635897435897436, 'Chư Pưh', 'chu puh')]
+PROV CANDS: [(0.2635897435897436, 'Phú Thọ', 'phu tho'), (0.2555729984301413, 'Bà Rịa - Vũng Tàu', 'ba ria - vung tau'), (0.24307692307692308, 'Cần Thơ', 'can tho')]
+------------------------------------------------------------
+TEXT: A:12A.21BlockA C/c BCA,P.AnKhánh,TP.Thủ Đức, TP. HCM
+GOLD: {'province': 'Hồ Chí Minh', 'district': 'Thủ Đức', 'ward': ''}
+PARSED: {'province': 'Hồ Chí Minh', 'district': 'Thanh Xuân', 'ward': 'Thanh'}
+WARD CANDS: [(0.29195402298850576, 'Minh Thạnh', 'minh thanh'), (0.29195402298850576, 'Thành Minh', 'thanh minh'), (0.2837209302325582, 'Thanh Chi', 'thanh chi')]
+DIST CANDS: [(0.20786516853932585, 'Thanh Chương', 'thanh chuong'), (0.20017286084701816, 'Châu Thành A', 'chau thanh a'), (0.2, 'Thuận Thành', 'thuan thanh')]
+PROV CANDS: [(0.3769230769230769, 'Hồ Chí Minh', 'ho chi minh'), (0.18372093023255814, 'Thanh Hóa', 'thanh hoa'), (0.09670329670329672, 'Thừa Thiên Huế', 'thua thien hue')]
+------------------------------------------------------------
+TEXT: L10C12 Hẻm 90, Ng, Bỉnh Khiêm, TP. Rạch Giá, Kiên Giang
+GOLD: {'province': 'Kiên Giang', 'district': '', 'ward': ''}
+PARSED: {'province': 'Kiên Giang', 'district': 'Rạch Giá', 'ward': 'Thanh'}
+WARD CANDS: [(0.3073684210526316, 'Hòa Bình Thạnh', 'hoa binh thanh'), (0.30358974358974355, 'Bình Phong Thạnh', 'binh phong thanh'), (0.29684210526315785, 'Tân Bình Thạnh', 'tan binh thanh')]
+DIST CANDS: [(0.2919765166340509, 'Giang Thành', 'giang thanh'), (0.28253968253968254, 'Bình Giang', 'binh giang'), (0.28253968253968254, 'Bình Thạnh', 'binh thanh')]
+PROV CANDS: [(0.28253968253968254, 'Kiên Giang', 'kien giang'), (0.18712273641851107, 'Ninh Bình', 'ninh binh'), (0.18712273641851107, 'Thanh Hóa', 'thanh hoa')]
+------------------------------------------------------------
+TEXT: 51 Phạm Ngũ Lão, Lê Lợi Sơn Tây, Hà Nội
+GOLD: {'province': 'Hà Nội', 'district': 'Sơn Tây', 'ward': 'Lê Lợi'}
+PARSED: {'province': 'Hà Nội', 'district': 'Sơn Tây', 'ward': 'Phạm Ngũ Lão'}
+WARD CANDS: [(0.3728506787330317, 'Phạm Ngũ Lão', 'pham ngu lao'), (0.34461538461538466, 'Ngũ Chỉ Sơn', 'ngu chi son'), (0.32173913043478264, 'Sơn Lôi', 'son loi')]
+DIST CANDS: [(0.34147812971342384, 'Ngũ Hành Sơn', 'ngu hanh son'), (0.30666666666666664, 'Sơn Hà', 'son ha'), (0.23617021276595745, 'Lạng Sơn', 'lang son')]
+PROV CANDS: [(0.30666666666666664, 'Hà Nội', 'ha noi'), (0.23617021276595745, 'Lạng Sơn', 'lang son'), (0.20666666666666667, 'Sơn La', 'son la')]
+------------------------------------------------------------
+TEXT: P. Minh Xuân TP. Tuyên Quang, Tuyên Quang
+GOLD: {'province': 'Tuyên Quang', 'district': 'Tuyên Quang', 'ward': 'Minh Xuân'}
+PARSED: {'province': 'Tuyên Quang', 'district': 'Tuyên Quang', 'ward': 'Xuân Thanh'}
+WARD CANDS: [(0.3931818181818182, 'Thanh Xuân Trung', 'thanh xuan trung'), (0.3891525423728813, 'Quảng Thanh', 'quang thanh'), (0.3891525423728813, 'Thanh Quang', 'thanh quang')]
+DIST CANDS: [(0.3891525423728813, 'Tuyên Quang', 'tuyen quang'), (0.37793103448275867, 'Thanh Xuân', 'thanh xuan'), (0.255593220338983, 'Thuận Thành', 'thuan thanh')]
+PROV CANDS: [(0.3891525423728813, 'Tuyên Quang', 'tuyen quang'), (0.2463157894736842, 'Thanh Hóa', 'thanh hoa'), (0.24413793103448272, 'Quảng Ninh', 'quang ninh')]
+------------------------------------------------------------
+TEXT: 14.5 Block A2, The Mansion, ĐS 7,KDC 13E,Ấp 5,PP,BC, TP.HCM
+GOLD: {'province': 'Hồ Chí Minh', 'district': '', 'ward': ''}
+PARSED: {'province': 'Thanh Hóa', 'district': '7', 'ward': None}
+WARD CANDS: [(0.22814814814814816, 'Ninh Thạnh Lợi A', 'ninh thanh loi a'), (0.2173598553345389, 'Ninh Thạnh Lợi', 'ninh thanh loi'), (0.2141093474426808, 'Thanh Bình Thịnh', 'thanh binh thinh')]
+DIST CANDS: [(0.198974358974359, 'Bình Thạnh', 'binh thanh'), (0.198974358974359, 'Thanh Bình', 'thanh binh'), (0.1896103896103896, 'Châu Thành A', 'chau thanh a')]
+PROV CANDS: [(0.1787941787941788, 'Thanh Hóa', 'thanh hoa'), (0.096, 'Ninh Thuận', 'ninh thuan'), (0.096, 'Bình Thuận', 'binh thuan')]
+------------------------------------------------------------
+TEXT: Phố Tân Mỹ Thị trấn Me, Gia Viễn, Ninh Bình
+GOLD: {'province': 'Ninh Bình', 'district': 'Gia Viễn', 'ward': 'Me'}
+PARSED: {'province': 'Ninh Bình', 'district': 'Gia Viễn', 'ward': 'Tấn Mỹ'}
+WARD CANDS: [(0.36707152496626183, 'Tân Bình Thạnh', 'tan binh thanh'), (0.36707152496626183, 'Tân Thuận Bình', 'tan thuan binh'), (0.36707152496626183, 'Tân Thành Bình', 'tan thanh binh')]
+DIST CANDS: [(0.3384615384615385, 'Ninh Bình', 'ninh binh'), (0.3254901960784313, 'Bình Gia', 'binh gia'), (0.3254901960784313, 'Gia Bình', 'gia binh')]
+PROV CANDS: [(0.3384615384615385, 'Ninh Bình', 'ninh binh'), (0.23846153846153845, 'Thái Bình', 'thai binh'), (0.2358490566037736, 'Ninh Thuận', 'ninh thuan')]
+------------------------------------------------------------
+TEXT: 31B Sư Vạn Hạnh, Phường 3 Quận 10, TP. Hồ Chí Minh
+GOLD: {'province': 'Hồ Chí Minh', 'district': '10', 'ward': '3'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '10', 'ward': 'Mỹ Phương'}
+WARD CANDS: [(0.3034246575342466, 'Nguyễn Văn Thảnh', 'nguyen van thanh'), (0.2991304347826087, 'Phương Thạnh', 'phuong thanh'), (0.28941176470588237, 'Minh Phượng', 'minh phuong')]
+DIST CANDS: [(0.25846153846153846, 'Văn Quan', 'van quan'), (0.2361904761904762, 'Vân Hồ', 'van ho'), (0.21913043478260869, 'Thanh Chương', 'thanh chuong')]
+PROV CANDS: [(0.3544117647058823, 'Hồ Chí Minh', 'ho chi minh'), (0.1890909090909091, 'Thanh Hóa', 'thanh hoa'), (0.12972972972972974, 'Bà Rịa - Vũng Tàu', 'ba ria - vung tau')]
+------------------------------------------------------------
+TEXT: 191A Nguyễn Thị Định An Phú, Quận 2, Tp Hồ Chí Minh
+GOLD: {'province': 'Hồ Chí Minh', 'district': '2', 'ward': 'An Phú'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '2', 'ward': 'Định An'}
+WARD CANDS: [(0.3963800904977376, 'Nguyễn Thị Minh Khai', 'nguyen thi minh khai'), (0.3055555555555556, 'Nguyễn An Ninh', 'nguyen an ninh'), (0.3013513513513514, 'Nguyễn Văn Thảnh', 'nguyen van thanh')]
+DIST CANDS: [(0.2674626865671642, 'Định Quán', 'đinh quan'), (0.24615384615384617, 'An Minh', 'an minh'), (0.23500000000000001, 'Ân Thi', 'an thi')]
+PROV CANDS: [(0.3525362318840579, 'Hồ Chí Minh', 'ho chi minh'), (0.20753623188405795, 'Thái Nguyên', 'thai nguyen'), (0.1874626865671642, 'Thanh Hóa', 'thanh hoa')]
+------------------------------------------------------------
+TEXT: Khu 5, Ngô Quyền, Vĩnh Yên Vĩnh Phúc
+GOLD: {'province': 'Vĩnh Phúc', 'district': 'Vĩnh Yên', 'ward': 'Ngô Quyền'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': 'Bình Thạnh', 'ward': 'Vĩnh Phúc'}
+WARD CANDS: [(0.448, 'Khánh Vĩnh Yên', 'khanh vinh yen'), (0.4266666666666667, 'Vĩnh Phúc', 'vinh phuc'), (0.4121212121212121, 'Phúc Yên', 'phuc yen')]
+DIST CANDS: [(0.4121212121212121, 'Vĩnh Yên', 'vinh yen'), (0.4121212121212121, 'Phúc Yên', 'phuc yen'), (0.29333333333333333, 'Ngô Quyền', 'ngo quyen')]
+PROV CANDS: [(0.4266666666666667, 'Vĩnh Phúc', 'vinh phuc'), (0.2787878787878788, 'Hưng Yên', 'hung yen'), (0.26356589147286824, 'Phú Yên', 'phu yen')]
+------------------------------------------------------------
+TEXT: Số 1410 Đường 30/4, Phường 12, Thành phố Vũng Tàu, Bà Rịa - Vũng Tàu.
+GOLD: {'province': 'Bà Rịa - Vũng Tàu', 'district': 'Vũng Tàu', 'ward': '12'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '6', 'ward': 'Thanh'}
+WARD CANDS: [(0.2685185185185185, 'Phương Thạnh', 'phuong thanh'), (0.24230769230769228, 'Phổ Thạnh', 'pho thanh'), (0.2331168831168831, 'Thanh Ba', 'thanh ba')]
+DIST CANDS: [(0.2331168831168831, 'Thanh Ba', 'thanh ba'), (0.21400000000000002, 'Bà Rịa', 'ba ria'), (0.18364197530864196, 'Thanh Chương', 'thanh chuong')]
+PROV CANDS: [(0.41077111383108933, 'Bà Rịa - Vũng Tàu', 'ba ria - vung tau'), (0.1673076923076923, 'Thanh Hóa', 'thanh hoa'), (0.09113924050632911, 'Bình Dương', 'binh duong')]
+------------------------------------------------------------
+TEXT: F2B PhanVănTr P.5,GV,TP.Hồ Chí Minh
+GOLD: {'province': 'Hồ Chí Minh', 'district': '', 'ward': ''}
+PARSED: {'province': 'Hồ Chí Minh', 'district': 'Bình Thạnh', 'ward': None}
+WARD CANDS: [(0.4207547169811321, 'Chí Minh', 'chi minh'), (0.30714285714285716, 'Minh Phượng', 'minh phuong'), (0.30714285714285716, 'Trường Minh', 'truong minh')]
+DIST CANDS: [(0.2850574712643678, 'U Minh Thượng', 'u minh thuong'), (0.2666666666666667, 'Dương Minh Châu', 'duong minh chau'), (0.25566037735849056, 'Chi Lăng', 'chi lang')]
+PROV CANDS: [(0.3952380952380952, 'Hồ Chí Minh', 'ho chi minh'), (0.14545454545454548, 'Bình Thuận', 'binh thuan'), (0.13090909090909092, 'Ninh Thuận', 'ninh thuan')]
+------------------------------------------------------------
+TEXT: 7/3/4/16 Thành Thái Phường 14, Quận 10, TP. Hồ Chí Minh
+GOLD: {'province': 'Hồ Chí Minh', 'district': '10', 'ward': '14'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '10', 'ward': 'Thái Phương'}
+WARD CANDS: [(0.31434511434511436, 'Phương Thạnh', 'phuong thanh'), (0.3051633298208641, 'Minh Phượng', 'minh phuong'), (0.3051633298208641, 'Thái Phương', 'thai phuong')]
+DIST CANDS: [(0.22203742203742205, 'Thanh Chương', 'thanh chuong'), (0.2137142857142857, 'U Minh Thượng', 'u minh thuong'), (0.20341880341880342, 'Chơn Thành', 'chon thanh')]
+PROV CANDS: [(0.3776908023483366, 'Hồ Chí Minh', 'ho chi minh'), (0.19371614301191767, 'Thanh Hóa', 'thanh hoa'), (0.19093782929399367, 'Thái Nguyên', 'thai nguyen')]
+------------------------------------------------------------
+TEXT: 820/12 Hậu Giang, Phường 12 Quận 6, TP. Hồ Chí Minh
+GOLD: {'province': 'Hồ Chí Minh', 'district': '6', 'ward': '12'}
+PARSED: {'province': 'Hồ Chí Minh', 'district': '6', 'ward': None}
+WARD CANDS: [(0.30857142857142855, 'Phương Thạnh', 'phuong thanh'), (0.29896480331262937, 'Minh Phượng', 'minh phuong'), (0.29714285714285715, 'Quan Hồ Thẩn', 'quan ho than')]
+DIST CANDS: [(0.22285714285714286, 'Thanh Chương', 'thanh chuong'), (0.2152112676056338, 'U Minh Thượng', 'u minh thuong'), (0.21325051759834368, 'Giang Thành', 'giang thanh')]
+PROV CANDS: [(0.36753623188405793, 'Hồ Chí Minh', 'ho chi minh'), (0.19317697228144987, 'Thanh Hóa', 'thanh hoa'), (0.19317697228144987, 'Hậu Giang', 'hau giang')]
+------------------------------------------------------------
+TEXT: Liên Minh,,TỉnhThái Nguyên
+GOLD: {'district': '', 'ward': 'Liên Minh', 'province': 'Thái Nguyên'}
+PARSED: {'province': 'Thái Nguyên', 'district': 'Thái Nguyên', 'ward': 'Liên Minh'}
+WARD CANDS: [(0.4562162162162162, 'Nguyên Bình', 'nguyen binh'), (0.4562162162162162, 'Bình Nguyên', 'binh nguyen'), (0.4562162162162162, 'Diễn Nguyên', 'dien nguyen')]
+DIST CANDS: [(0.4562162162162162, 'Nguyên Bình', 'nguyen binh'), (0.4345945945945946, 'Hưng Nguyên', 'hung nguyen'), (0.39135135135135135, 'Thái Nguyên', 'thai nguyen')]
+PROV CANDS: [(0.39135135135135135, 'Thái Nguyên', 'thai nguyen'), (0.17777777777777778, 'Ninh Thuận', 'ninh thuan'), (0.16470588235294117, 'Tây Ninh', 'tay ninh')]
+------------------------------------------------------------
+TEXT: X Bình Thuận H.Tây Son Tỉnh Bình Định
+GOLD: {'district': 'Tây Sơn', 'ward': 'Bình Thuận', 'province': 'Bình Định'}
+PARSED: {'province': 'Bình Thuận', 'district': 'Sơn Tịnh', 'ward': 'Tịnh Bình'}
+WARD CANDS: [(0.4474074074074075, 'Tân Thuận Bình', 'tan thuan binh'), (0.4266666666666667, 'Bình Thuận', 'binh thuan'), (0.4266666666666667, 'Thuận Bình', 'thuan binh')]
+DIST CANDS: [(0.4, 'Bình Sơn', 'binh son'), (0.4, 'Sơn Tịnh', 'son tinh'), (0.29333333333333333, 'Bình Thạnh', 'binh thanh')]
+PROV CANDS: [(0.4266666666666667, 'Bình Thuận', 'binh thuan'), (0.41360544217687073, 'Bình Định', 'binh đinh'), (0.29333333333333333, 'Ninh Thuận', 'ninh thuan')]
+------------------------------------------------------------
+TEXT:  Chợ Chu, , T Thái Nguyên
+GOLD: {'district': '', 'ward': 'Chợ Chu', 'province': 'Thái Nguyên'}
+PARSED: {'province': 'Thái Nguyên', 'district': 'Thái Nguyên', 'ward': 'Chợ Chu'}
+WARD CANDS: [(0.5743589743589743, 'Nguyễn Thái Học', 'nguyen thai hoc'), (0.5514285714285714, 'Thái Nguyên', 'thai nguyen'), (0.5266666666666666, 'Nguyễn Thái Bình', 'nguyen thai binh')]
+DIST CANDS: [(0.5514285714285714, 'Thái Nguyên', 'thai nguyen'), (0.3557142857142857, 'Thuỷ Nguyên', 'thuy nguyen'), (0.3557142857142857, 'Hưng Nguyên', 'hung nguyen')]
+PROV CANDS: [(0.5514285714285714, 'Thái Nguyên', 'thai nguyen'), (0.29545454545454547, 'Thái Bình', 'thai binh'), (0.18947368421052635, 'Thừa Thiên Huế', 'thua thien hue')]
+------------------------------------------------------------
+TEXT: Hải Ba  Hải Lăng 
+GOLD: {'district': 'Hải Lăng', 'ward': 'Hải Ba', 'province': ''}
+PARSED: {'province': 'Quảng Trị', 'district': 'Hải Lăng', 'ward': None}
+WARD CANDS: [(0.7582608695652173, 'Hải Lạng', 'hai lang'), (0.7345454545454546, 'Ba Láng', 'ba lang'), (0.7085714285714285, 'Hải Ba', 'hai ba')]
+DIST CANDS: [(0.7582608695652173, 'Hải Lăng', 'hai lang'), (0.6666666666666667, 'Hai Bà Trưng', 'hai ba trung'), (0.496, 'Lang Chánh', 'lang chanh')]
+PROV CANDS: [(0.4733333333333333, 'Hải Phòng', 'hai phong'), (0.37913043478260866, 'Lạng Sơn', 'lang son'), (0.375, 'Bà Rịa - Vũng Tàu', 'ba ria - vung tau')]
+------------------------------------------------------------
+TEXT: Phường Phú Lợi  TBình Dương
+GOLD: {'district': '', 'ward': 'Phú Lợi', 'province': 'Bình Dương'}
+PARSED: {'province': None, 'district': None, 'ward': 'Phương Phú'}
+WARD CANDS: [(0.5650793650793651, 'Phú Phương', 'phu phuong'), (0.5650793650793651, 'Phương Phú', 'phuong phu'), (0.5485714285714285, 'Phú Dương', 'phu duong')]
+DIST CANDS: [(0.3876447876447876, 'Tương Dương', 'tuong duong'), (0.37142857142857144, 'Dương Kinh', 'duong kinh'), (0.3646341463414634, 'Dương Minh Châu', 'duong minh chau')]
+PROV CANDS: [(0.35428571428571426, 'Hải Dương', 'hai duong'), (0.32698412698412693, 'Bình Dương', 'binh duong'), (0.3168831168831169, 'Phú Thọ', 'phu tho')]
+------------------------------------------------------------
+TEXT: Thị Trấn Yên Bình  Yên Bình T Yên Bái
+GOLD: {'district': 'Yên Bình', 'ward': 'Yên Bình', 'province': 'Yên Bái'}
+PARSED: {'province': 'Yên Bái', 'district': 'Trấn Yên', 'ward': 'Bình Yên'}
+WARD CANDS: [(0.44545454545454544, 'Yên Bình', 'yen binh'), (0.44545454545454544, 'Bình Yên', 'binh yen'), (0.44545454545454544, 'Trấn Yên', 'tran yen')]
+DIST CANDS: [(0.44545454545454544, 'Trấn Yên', 'tran yen'), (0.44545454545454544, 'Yên Bình', 'yen binh'), (0.43023255813953487, 'Yên Bái', 'yen bai')]
+PROV CANDS: [(0.43023255813953487, 'Yên Bái', 'yen bai'), (0.3065217391304348, 'Bình Thuận', 'binh thuan'), (0.2922222222222222, 'Thái Bình', 'thai binh')]
+------------------------------------------------------------
+TEXT: XãBù Gia Mập,,T Bình Phước
+GOLD: {'district': '', 'ward': 'Bù Gia Mập', 'province': 'Bình Phước'}
+PARSED: {'province': 'Bình Phước', 'district': 'Bù Gia Mập', 'ward': 'Bù Gia Mập'}
+WARD CANDS: [(0.5650793650793651, 'Bình Phước', 'binh phuoc'), (0.5650793650793651, 'Phước Bình', 'phuoc binh'), (0.5536585365853659, 'Hiệp Bình Phước', 'hiep binh phuoc')]
+DIST CANDS: [(0.5310924369747898, 'Bình Gia', 'binh gia'), (0.5310924369747898, 'Gia Bình', 'gia binh'), (0.37142857142857144, 'Ninh Phước', 'ninh phuoc')]
+PROV CANDS: [(0.5650793650793651, 'Bình Phước', 'binh phuoc'), (0.37142857142857144, 'Bình Thuận', 'binh thuan'), (0.35966386554621843, 'Hoà Bình', 'hoa binh')]
+------------------------------------------------------------
+TEXT: , H Nam Trực, Nam Đị8nh
+GOLD: {'district': 'Nam Trực', 'ward': '', 'province': 'Nam Định'}
+PARSED: {'province': 'Nam Định', 'district': 'Nam Trực', 'ward': 'Nam Hải'}
+WARD CANDS: [(0.3878378378378378, 'Điện Nam Trung', 'đien nam trung'), (0.3778801843317972, 'Nam Ninh', 'nam ninh'), (0.37222222222222223, 'Bình Định Nam', 'binh đinh nam')]
+DIST CANDS: [(0.3944444444444445, 'Hàm Thuận Nam', 'ham thuan nam'), (0.3778801843317972, 'Nam Định', 'nam đinh'), (0.3778801843317972, 'Nam Trực', 'nam truc')]
+PROV CANDS: [(0.3778801843317972, 'Nam Định', 'nam đinh'), (0.33694581280788183, 'Hà Nam', 'ha nam'), (0.3214285714285714, 'Quảng Nam', 'quang nam')]
+------------------------------------------------------------
+TEXT:  Huyện Khánh Sơn TKhánh Hòa
+GOLD: {'district': 'Khánh Sơn', 'ward': '', 'province': 'Khánh Hòa'}
+PARSED: {'province': 'Thanh Hóa', 'district': 'Khánh Sơn', 'ward': 'Yên Khánh'}
+WARD CANDS: [(0.5666666666666667, 'Thạnh Hòa Sơn', 'thanh hoa son'), (0.5666666666666667, 'Tân Khánh Hòa', 'tan khanh hoa'), (0.5485714285714285, 'Khánh Hòa', 'khanh hoa')]
+DIST CANDS: [(0.5485714285714285, 'Khánh Sơn', 'khanh son'), (0.5125541125541124, 'Sơn Hòa', 'son hoa'), (0.3771428571428571, 'Thanh Sơn', 'thanh son')]
+PROV CANDS: [(0.5485714285714285, 'Khánh Hòa', 'khanh hoa'), (0.3771428571428571, 'Thanh Hóa', 'thanh hoa'), (0.3126050420168067, 'Lạng Sơn', 'lang son')]
+------------------------------------------------------------
+TEXT: XTân Thạnh, hAn Minh 
+GOLD: {'district': 'An Minh', 'ward': 'Tân Thạnh', 'province': ''}
+PARSED: {'province': 'Bắc Giang', 'district': 'Lạng Giang', 'ward': 'Tân Thanh'}
+WARD CANDS: [(0.4666666666666667, 'Minh Thạnh', 'minh thanh'), (0.4666666666666667, 'Thành Minh', 'thanh minh'), (0.43999999999999995, 'Thịnh Minh', 'thinh minh')]
+DIST CANDS: [(0.40740740740740744, 'An Minh', 'an minh'), (0.4, 'Minh Hóa', 'minh hoa'), (0.3896103896103896, 'U Minh Thượng', 'u minh thuong')]
+PROV CANDS: [(0.3262672811059908, 'Hồ Chí Minh', 'ho chi minh'), (0.24, 'Ninh Thuận', 'ninh thuan'), (0.2206896551724138, 'Thanh Hóa', 'thanh hoa')]
+------------------------------------------------------------
+TEXT: XãQuỳn1 Lâm, H. Quỳnh Phụ,  Thai Bình
+GOLD: {'district': 'Quỳnh Phụ', 'ward': 'Quỳnh Lâm', 'province': 'Thái Bình'}
+PARSED: {'province': 'Thái Bình', 'district': 'Quỳnh Phụ', 'ward': 'Lâm'}
+WARD CANDS: [(0.44, 'Nguyễn Thái Bình', 'nguyen thai binh'), (0.42823529411764705, 'Thái Bình Trung', 'thai binh trung'), (0.4266666666666667, 'Thái Bình', 'thai binh')]
+DIST CANDS: [(0.4266666666666667, 'Thái Bình', 'thai binh'), (0.29333333333333333, 'Quỳnh Phụ', 'quynh phu'), (0.29333333333333333, 'Bình Thuỷ', 'binh thuy')]
+PROV CANDS: [(0.4266666666666667, 'Thái Bình', 'thai binh'), (0.28985507246376807, 'Quảng Bình', 'quang binh'), (0.28985507246376807, 'Bình Thuận', 'binh thuan')]
+------------------------------------------------------------
+TEXT: X.Nà Tấu, , T.Điện Biên
+GOLD: {'district': '', 'ward': 'Nà Tấu', 'province': 'Điện Biên'}
+PARSED: {'province': 'Điện Biên', 'district': 'Điện Biên', 'ward': 'Nà Tấu'}
+WARD CANDS: [(0.35, 'Điện Biên', 'đien bien'), (0.3384615384615385, 'Bùi Thị Xuân', 'bui thi xuan'), (0.33285714285714285, 'Tân Biên', 'tan bien')]
+DIST CANDS: [(0.3533333333333334, 'Điện Biên Phủ', 'đien bien phu'), (0.35, 'Điện Biên', 'đien bien'), (0.33285714285714285, 'Tân Biên', 'tan bien')]
+PROV CANDS: [(0.35, 'Điện Biên', 'đien bien'), (0.17777777777777778, 'Thái Bình', 'thai binh'), (0.17777777777777778, 'Ninh Bình', 'ninh binh')]
+------------------------------------------------------------
+TEXT: , HuyệnChâu Thành, TỉnhTiền Giang
+GOLD: {'district': 'Châu Thành', 'ward': '', 'province': 'Tiền Giang'}
+PARSED: {'province': 'Đồng Tháp', 'district': 'Châu Thành', 'ward': None}
+WARD CANDS: [(0.37142857142857144, 'Thanh Giang', 'thanh giang'), (0.3574750830564784, 'Hiền Giang', 'hien giang'), (0.3574750830564784, 'Giang Tiên', 'giang tien')]
+DIST CANDS: [(0.37142857142857144, 'Giang Thành', 'giang thanh'), (0.3574750830564784, 'Ninh Giang', 'ninh giang'), (0.32752613240418116, 'Hà Giang', 'ha giang')]
+PROV CANDS: [(0.3574750830564784, 'Tiền Giang', 'tien giang'), (0.34285714285714286, 'Hậu Giang', 'hau giang'), (0.3388704318936877, 'Kiên Giang', 'kien giang')]
+------------------------------------------------------------
+TEXT:  tPPhổ Yên Tỉnh Thái Nguyên
+GOLD: {'district': 'Phổ Yên', 'ward': '', 'province': 'Thái Nguyên'}
+PARSED: {'province': 'Thái Nguyên', 'district': 'Thái Nguyên', 'ward': 'Yên Tĩnh'}
+WARD CANDS: [(0.5806949806949806, 'Thái Nguyên', 'thai nguyen'), (0.5650793650793651, 'Yên Nguyên', 'yen nguyen'), (0.5310924369747898, 'Yên Thái', 'yen thai')]
+DIST CANDS: [(0.5806949806949806, 'Thái Nguyên', 'thai nguyen'), (0.3876447876447876, 'Thuỷ Nguyên', 'thuy nguyen'), (0.3771428571428571, 'Yên Thành', 'yen thanh')]
+PROV CANDS: [(0.5806949806949806, 'Thái Nguyên', 'thai nguyen'), (0.34112554112554105, 'Hà Tĩnh', 'ha tinh'), (0.3168831168831169, 'Yên Bái', 'yen bai')]
+------------------------------------------------------------
+TEXT: X. Hà Hồi H. Thường Tin TPHàNội
+GOLD: {'district': 'Thường Tín', 'ward': 'Hà Hồi', 'province': 'Hà Nội'}
+PARSED: {'province': 'Hà Nội', 'district': 'Thường Tín', 'ward': None}
+WARD CANDS: [(0.46178861788617886, 'Thường Tín', 'thuong tin'), (0.46178861788617886, 'Hội Thương', 'hoi thuong'), (0.44666666666666666, 'Thượng Hà', 'thuong ha')]
+DIST CANDS: [(0.46178861788617886, 'Thường Tín', 'thuong tin'), (0.3047619047619048, 'Thường Xuân', 'thuong xuan'), (0.28363636363636363, 'U Minh Thượng', 'u minh thuong')]
+PROV CANDS: [(0.2807017543859649, 'Hà Tĩnh', 'ha tinh'), (0.26306306306306304, 'Hà Nội', 'ha noi'), (0.2564102564102564, 'Hà Giang', 'ha giang')]
+------------------------------------------------------------
+TEXT: Sơn Thủy T Quảng Bình
+GOLD: {'district': '', 'ward': 'Sơn Thủy', 'province': 'Quảng Bình'}
+PARSED: {'province': 'Quảng Bình', 'district': 'Lệ Thủy', 'ward': 'Sơn Thủy'}
+WARD CANDS: [(0.600921658986175, 'Quảng Bình', 'quang binh'), (0.600921658986175, 'Quảng Thủy', 'quang thuy'), (0.5828571428571427, 'Quảng Sơn', 'quang son')]
+DIST CANDS: [(0.600921658986175, 'Quang Bình', 'quang binh'), (0.5828571428571427, 'Bình Thuỷ', 'binh thuy'), (0.5635467980295565, 'Bình Sơn', 'binh son')]
+PROV CANDS: [(0.600921658986175, 'Quảng Bình', 'quang binh'), (0.40368663594470044, 'Quảng Ninh', 'quang ninh'), (0.3964285714285714, 'Tuyên Quang', 'tuyen quang')]
+------------------------------------------------------------
+TEXT: Xan Tiến, H. An Lão, 
+GOLD: {'district': 'An Lão', 'ward': 'An Tiến', 'province': ''}
+PARSED: {'province': 'Hải Phòng', 'district': 'An Lão', 'ward': 'An Tiến'}
+WARD CANDS: [(0.39, 'Ân Hảo Tây', 'an hao tay'), (0.39, 'Tân An Hội', 'tan an hoi'), (0.37883597883597886, 'An Tiến', 'an tien')]
+DIST CANDS: [(0.356043956043956, 'Hoà An', 'hoa an'), (0.356043956043956, 'Hải An', 'hai an'), (0.356043956043956, 'An Lão', 'an lao')]
+PROV CANDS: [(0.3492063492063492, 'Long An', 'long an'), (0.34285714285714286, 'An Giang', 'an giang'), (0.31957671957671957, 'Nghệ An', 'nghe an')]
+------------------------------------------------------------
+TEXT: X. HoDng Quỳ,,9hanh Hóa
+GOLD: {'district': '', 'ward': 'Hoằng Quỳ', 'province': 'Thanh Hóa'}
+PARSED: {'province': 'Thanh Hóa', 'district': 'Quy Nhơn', 'ward': 'Hoằng Quý'}
+WARD CANDS: [(0.425, 'Quỳnh Hoa', 'quynh hoa'), (0.41818181818181815, 'Nguyên Hòa', 'nguyen hoa'), (0.41587301587301584, 'Thạnh Hòa Sơn', 'thanh hoa son')]
+DIST CANDS: [(0.4064516129032258, 'Quan Hóa', 'quan hoa'), (0.4, 'Quảng Hòa', 'quang hoa'), (0.4, 'Thạnh Hóa', 'thanh hoa')]
+PROV CANDS: [(0.4, 'Thanh Hóa', 'thanh hoa'), (0.4, 'Khánh Hòa', 'khanh hoa'), (0.32903225806451614, 'Hoà Bình', 'hoa binh')]
+------------------------------------------------------------
+TEXT: X.Tân Tiến,H.Đồng Phú,
+GOLD: {'district': 'Đồng Phú', 'ward': 'Tân Tiến', 'province': ''}
+PARSED: {'province': 'Tiền Giang', 'district': 'Đồng Phú', 'ward': 'Tân Tiến'}
+WARD CANDS: [(0.23414634146341468, 'Xuân Thới Thượng', 'xuan thoi thuong'), (0.23157894736842108, 'Vĩnh Phú Đông', 'vinh phu đong'), (0.22857142857142856, 'Phú Thượng', 'phu thuong')]
+DIST CANDS: [(0.22222222222222224, 'Thường Xuân', 'thuong xuan'), (0.21621621621621623, 'Tân Phú Đông', 'tan phu đong'), (0.2057142857142857, 'Đan Phượng', 'đan phuong')]
+PROV CANDS: [(0.20512820512820512, 'Thừa Thiên Huế', 'thua thien hue'), (0.17777777777777778, 'Thái Nguyên', 'thai nguyen'), (0.17500000000000002, 'Phú Thọ', 'phu tho')]
+------------------------------------------------------------
+TEXT: FHim Lam   Điện Biê
+GOLD: {'district': '', 'ward': 'Him Lam', 'province': 'Điện Biên'}
+PARSED: {'province': 'Điện Biên', 'district': None, 'ward': 'Lam Điền'}
+WARD CANDS: [(0.6559999999999999, 'Lam Điền', 'lam đien'), (0.4461538461538461, 'Điện Biên', 'đien bien'), (0.4461538461538461, 'Diêm Điền', 'diem đien')]
+DIST CANDS: [(0.4461538461538461, 'Điện Biên', 'đien bien'), (0.4380952380952381, 'Điện Biên Phủ', 'đien bien phu'), (0.42400000000000004, 'Lâm Bình', 'lam binh')]
+PROV CANDS: [(0.4461538461538461, 'Điện Biên', 'đien bien'), (0.392, 'Lâm Đồng', 'lam đong'), (0.2153846153846154, 'Bình Định', 'binh đinh')]
+------------------------------------------------------------
+TEXT: PHoà Quý Q.ngũ Hành sơn Đà Nẵng
+GOLD: {'district': 'Ngũ Hành Sơn', 'ward': 'Hoà Quý', 'province': 'Đà Nẵng'}
+PARSED: {'province': 'Đà Nẵng', 'district': 'Ngũ Hành Sơn', 'ward': 'Quý Quân'}
+WARD CANDS: [(0.42276422764227645, 'Hạnh Sơn', 'hanh son'), (0.4066666666666666, 'Quý Sơn', 'quy son'), (0.38974358974358975, 'Sơn Đà', 'son đa')]
+DIST CANDS: [(0.45333333333333337, 'Ngũ Hành Sơn', 'ngu hanh son'), (0.30077519379844964, 'Nghĩa Hành', 'nghia hanh'), (0.2894308943089431, 'Ngân Sơn', 'ngan son')]
+PROV CANDS: [(0.4066666666666666, 'Đà Nẵng', 'đa nang'), (0.26991869918699185, 'Lạng Sơn', 'lang son'), (0.2358974358974359, 'Sơn La', 'son la')]
+------------------------------------------------------------

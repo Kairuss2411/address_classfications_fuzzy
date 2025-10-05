@@ -1,0 +1,196 @@
+{'text': 'TT Tân Bình Huyện Yên Sơn, Tuyên Quang', 'result': {'province': 'Tuyên Quang', 'district': 'Yên Sơn', 'ward': 'Tân Bình'}, '_parsed': {'province': 'Tuyên Quang', 'district': 'Dĩ An', 'ward': 'Tân Bình'}}
+{'text': '357/28,Ng-T- Thuật,P1,Q3,TP.HồChíMinh.', 'result': {'province': 'Hồ Chí Minh', 'district': '', 'ward': ''}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '3', 'ward': 'Thiện Thuật'}}
+{'text': '284DBis Ng Văn Giáo, P3, Mỹ Tho, T.Giang.', 'result': {'province': 'Tiền Giang', 'district': 'Mỹ Tho', 'ward': '3'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '10', 'ward': 'Văn Giáo'}}
+{'text': '59/12 Ng-B-Khiêm, Đa Kao Quận 1, TP. Hồ Chí Minh', 'result': {'province': 'Hồ Chí Minh', 'district': '1', 'ward': 'Đa Kao'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '1', 'ward': 'Ea Kao'}}
+{'text': 'T18,Cẩm Bình, Cẩm Phả, Quảng Ninh.', 'result': {'province': 'Quảng Ninh', 'district': 'Cẩm Phả', 'ward': 'Cẩm Bình'}, '_parsed': {'province': 'Khánh Hòa', 'district': 'Cam Ranh', 'ward': 'Cam Bình'}}
+{'text': 'D2, Thạnh Lợi, Vĩnh Thạnh Cần Thơ', 'result': {'province': 'Cần Thơ', 'district': 'Vĩnh Thạnh', 'ward': 'Thạnh Lợi'}, '_parsed': {'province': 'Cần Thơ', 'district': 'Vĩnh Thạnh', 'ward': 'Thanh'}}
+{'text': 'Khu phố 4 Thị trấn, Dương Minh Châu, Tây Ninh', 'result': {'province': 'Tây Ninh', 'district': 'Dương Minh Châu', 'ward': ''}, '_parsed': {'province': 'Tây Ninh', 'district': 'Đông Hà', 'ward': 'Dương Minh Châu'}}
+{'text': 'Phú Lộc Phú Thạnh, Phú Tân, An Giang', 'result': {'province': 'An Giang', 'district': 'Phú Tân', 'ward': 'Phú Thạnh'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': 'Tân Phú', 'ward': 'Phú Thạnh'}}
+{'text': 'Nam chính Tiền hải, Thái bình', 'result': {'province': 'Thái Bình', 'district': 'Tiền Hải', 'ward': 'Nam Chính'}, '_parsed': {'province': 'Thái Bình', 'district': 'Tiền Hải', 'ward': None}}
+{'text': 'Pháp Ngỡ, Vĩnh Hòa Vĩnh Lộc, Thanh Hóa', 'result': {'province': 'Thanh Hóa', 'district': 'Vĩnh Lộc', 'ward': 'Vĩnh Hòa'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Vĩnh Lộc', 'ward': None}}
+{'text': 'Tiểu khu 3, thị trấn Ba Hàng, huyện Phổ Yên, tỉnh Thái Nguyên.', 'result': {'province': '', 'district': '', 'ward': ''}, '_parsed': {'province': 'Thái Nguyên', 'district': 'Phổ Yên', 'ward': 'Ba Hàng'}}
+{'text': 'Hoằng Anh Thành phố Thanh Hóa, Thanh Hóa', 'result': {'province': 'Thanh Hóa', 'district': 'Thanh Hóa', 'ward': 'Hoằng Anh'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Phổ Thạnh'}}
+{'text': 'KP 1B, P.An Phú, TX.Thuận An, Bình Dương', 'result': {'province': 'Bình Dương', 'district': 'Thuận An', 'ward': 'An Phú'}, '_parsed': {'province': 'Bình Dương', 'district': 'Thuận An', 'ward': None}}
+{'text': 'TT. Phù Mỹ Phù Mỹ, Bình Định', 'result': {'province': 'Bình Định', 'district': 'Phù Mỹ', 'ward': 'Phù Mỹ'}, '_parsed': {'province': 'Bình Định', 'district': 'Phú Mỹ', 'ward': 'Trần Phú'}}
+{'text': '154/4/81 Nguyễn - Phúc Chu, P15, TB, TP. Hồ Chí Minh', 'result': {'province': '', 'district': '', 'ward': ''}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '4', 'ward': 'Phúc Chu'}}
+{'text': 'Tổ 8, Ấp An Bình Minh Hòa, Châu Thành, Kiên Giang', 'result': {'province': 'Kiên Giang', 'district': 'Châu Thành', 'ward': 'Minh Hòa'}, '_parsed': {'province': 'Hà Nội', 'district': 'Thanh Oai', 'ward': 'Bình Minh'}}
+{'text': 'Phường Định Công, Quận Hoàng Mai, Thành phố Hà Nội', 'result': {'province': 'Hà Nội', 'district': 'Hoàng Mai', 'ward': 'Định Công'}, '_parsed': {'province': 'Hà Nội', 'district': 'Hoàng Mai', 'ward': 'Phương Định'}}
+{'text': 'Đức Long TP. Phan Thiết, Bình Thuận', 'result': {'province': 'Bình Thuận', 'district': 'Phan Thiết', 'ward': 'Đức Long'}, '_parsed': {'province': 'Bình Thuận', 'district': 'Phan Thiết', 'ward': 'Long Thạnh'}}
+{'text': 'Tổ 1, Phú trung P.An Lộc, TX.Bình Long, Bình Phước', 'result': {'province': 'Bình Phước', 'district': 'Bình Long', 'ward': 'An Lộc'}, '_parsed': {'province': 'Bình Phước', 'district': '1', 'ward': 'Phú Trung'}}
+{'text': 'Thái Hòa Huyện Thái Thụy, Thái Bình', 'result': {'province': 'Thái Bình', 'district': 'Thái Thụy', 'ward': 'Thái Hòa'}, '_parsed': {'province': 'Hà Nội', 'district': 'Ba Vì', 'ward': 'Thái Hòa'}}
+{'text': 'T. Phước Trạch 2 Ea Phê, Krông Păc, Đắk Lắk', 'result': {'province': 'Đắk Lắk', 'district': 'Krông Pắc', 'ward': 'Ea Phê'}, '_parsed': {'province': 'Đắk Lắk', 'district': 'Krông Pắc', 'ward': 'Phước Trạch'}}
+{'text': 'Nam hải Nam trực - Nam định', 'result': {'province': 'Nam Định', 'district': 'Nam Trực', 'ward': 'Nam Hải'}, '_parsed': {'province': 'Nam Định', 'district': 'Nam Trực', 'ward': 'Hải Nam'}}
+{'text': '489/24A/18 Huỳnh Văn Bánh Phường 13, Phú Nhuận, TP. Hồ Chí Minh', 'result': {'province': 'Hồ Chí Minh', 'district': 'Phú Nhuận', 'ward': '13'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '8', 'ward': 'Phú Nhuận'}}
+{'text': '285 B/1A Bình Gĩa Phường 8,Vũng Tàu,Bà Rịa - Vũng Tàu', 'result': {'province': 'Bà Rịa - Vũng Tàu', 'district': 'Vũng Tàu', 'ward': '8'}, '_parsed': {'province': 'Bà Rịa - Vũng Tàu', 'district': 'Vũng Tàu', 'ward': 'Gia Phương'}}
+{'text': 'Thới Hòa A Thị trấn Cờ Đỏ, Cờ Đỏ, Cần Thơ', 'result': {'province': 'Cần Thơ', 'district': 'Cờ Đỏ', 'ward': 'Cờ Đỏ'}, '_parsed': {'province': 'Cần Thơ', 'district': 'Cờ Đỏ', 'ward': 'Thới Hòa'}}
+{'text': 'Xã Tân Bình Huyện Như Xuân, Thanh Hoá', 'result': {'province': 'Thanh Hóa', 'district': 'Như Xuân', 'ward': 'Tân Bình'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Dĩ An', 'ward': 'Tân Bình'}}
+{'text': '55/30 Nguyễn - Thượng Hiền,P5,BT, TP. Hồ Chí Minh', 'result': {'province': 'Hồ Chí Minh', 'district': 'Bình Thạnh', 'ward': '5'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': 'Bình Thạnh', 'ward': 'Thượng Hiền'}}
+{'text': '290 Tùng Thiện- Vương,P.13, Quận 8, TP. Hồ Chí Minh.', 'result': {'province': 'Hồ Chí Minh', 'district': '8', 'ward': '13'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '8', 'ward': None}}
+{'text': '8 Trịnh Văn Cấn P.C-Ô-Lãnh, Q.1, TP. Hồ Chí Minh', 'result': {'province': 'Hồ Chí Minh', 'district': '1', 'ward': ''}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '8', 'ward': 'Thanh'}}
+{'text': 'Thái Hòa, Hợp Đồng Chương Mỹ, Hà Nội', 'result': {'province': 'Hà Nội', 'district': 'Chương Mỹ', 'ward': 'Hợp Đồng'}, '_parsed': {'province': 'Hà Nội', 'district': 'Ba Vì', 'ward': 'Thái Hòa'}}
+{'text': 'Thôn Yến Thạch Xá- Thạch Thất-Hà Nội', 'result': {'province': 'Hà Nội', 'district': 'Thạch Thất', 'ward': 'Thạch Xá'}, '_parsed': {'province': 'Hà Nội', 'district': 'Thạch Thất', 'ward': 'Yên Thạch'}}
+{'text': 'Khu phố Nam Tân, TT Thuận Nam, Hàm Thuận Bắc, Bình Thuận.', 'result': {'province': '', 'district': '', 'ward': ''}, '_parsed': {'province': 'Bình Thuận', 'district': 'Hàm Thuận Bắc', 'ward': 'Thuận Nam'}}
+{'text': 'Sơn Hà Nho Quan, Ninh Bình', 'result': {'province': 'Ninh Bình', 'district': 'Nho Quan', 'ward': 'Sơn Hà'}, '_parsed': {'province': 'Ninh Bình', 'district': 'Nho Quan', 'ward': None}}
+{'text': '3/107 Ngõ Quỳnh Thanh Nhàn, Hai Bà Trưng, Hà Nội', 'result': {'province': 'Hà Nội', 'district': 'Hai Bà Trưng', 'ward': 'Thanh Nhàn'}, '_parsed': {'province': 'Hà Nội', 'district': 'Hai Bà Trưng', 'ward': 'Quỳnh Thanh'}}
+{'text': 'Cụm 5, Ngọc Tảo, Phúc Thọ Hà Nội', 'result': {'province': 'Hà Nội', 'district': 'Phúc Thọ', 'ward': 'Ngọc Tảo'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': 'Bình Thạnh', 'ward': 'Phúc Thọ'}}
+{'text': 'Hoằng Minh, Hoằng Hóa Thanh Hóa', 'result': {'province': 'Thanh Hóa', 'district': 'Hoằng Hóa', 'ward': 'Hoằng Minh'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Hoàng Hoa'}}
+{'text': 'Châu Thạnh Châu Phú A, Châu Đốc, An Giang', 'result': {'province': 'An Giang', 'district': 'Châu Đốc', 'ward': 'Châu Phú A'}, '_parsed': {'province': 'An Giang', 'district': 'Châu Đốc', 'ward': 'Thanh Châu'}}
+{'text': 'Liên Bình, Hải Bình Tĩnh Gia, Thanh Hóa', 'result': {'province': 'Thanh Hóa', 'district': 'Tĩnh Gia', 'ward': 'Hải Bình'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Bình Tịnh'}}
+{'text': '02 Tú Xương, Đông Thọ Thành phố Thanh Hóa, Thanh Hóa', 'result': {'province': 'Thanh Hóa', 'district': 'Thanh Hóa', 'ward': 'Đông Thọ'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Tư'}}
+{'text': 'Tân Trung Tân Thành, Tân Châu, Tây Ninh', 'result': {'province': 'Tây Ninh', 'district': 'Tân Châu', 'ward': 'Tân Thành'}, '_parsed': {'province': 'Tây Ninh', 'district': 'Lạng Giang', 'ward': 'Tân Thanh'}}
+{'text': 'Hà Tân Hưng Hà, Tân Hưng, Long An', 'result': {'province': 'Long An', 'district': 'Tân Hưng', 'ward': 'Hưng Hà'}, '_parsed': {'province': 'Long An', 'district': 'Tân Hưng', 'ward': None}}
+{'text': 'Ngọc Chi, Vĩnh Ngọc Đông Anh, Hà Nội', 'result': {'province': 'Hà Nội', 'district': 'Đông Anh', 'ward': 'Vĩnh Ngọc'}, '_parsed': {'province': 'Hà Nội', 'district': 'Đông Anh', 'ward': 'Ngọc Đông'}}
+{'text': '55/21/1 Khu phố 2, Thới An Quận 12, TP. Hồ Chí Minh', 'result': {'province': 'Hồ Chí Minh', 'district': '12', 'ward': 'Thới An'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '12', 'ward': None}}
+{'text': '- Khu B Chu Hoà, Việt HhiPhú Thọ', 'result': {'province': '', 'district': '', 'ward': ''}, '_parsed': {'province': 'Phú Thọ', 'district': 'Phú Thọ', 'ward': 'Chu Hóa'}}
+{'text': 'A:12A.21BlockA C/c BCA,P.AnKhánh,TP.Thủ Đức, TP. HCM', 'result': {'province': 'Hồ Chí Minh', 'district': 'Thủ Đức', 'ward': ''}, '_parsed': {'province': 'Hồ Chí Minh', 'district': 'Thanh Xuân', 'ward': 'Thanh'}}
+{'text': 'L10C12 Hẻm 90, Ng, Bỉnh Khiêm, TP. Rạch Giá, Kiên Giang', 'result': {'province': 'Kiên Giang', 'district': '', 'ward': ''}, '_parsed': {'province': 'Kiên Giang', 'district': 'Rạch Giá', 'ward': 'Thanh'}}
+{'text': '51 Phạm Ngũ Lão, Lê Lợi Sơn Tây, Hà Nội', 'result': {'province': 'Hà Nội', 'district': 'Sơn Tây', 'ward': 'Lê Lợi'}, '_parsed': {'province': 'Hà Nội', 'district': 'Sơn Tây', 'ward': 'Phạm Ngũ Lão'}}
+{'text': 'P. Minh Xuân TP. Tuyên Quang, Tuyên Quang', 'result': {'province': 'Tuyên Quang', 'district': 'Tuyên Quang', 'ward': 'Minh Xuân'}, '_parsed': {'province': 'Tuyên Quang', 'district': 'Tuyên Quang', 'ward': 'Xuân Thanh'}}
+{'text': '14.5 Block A2, The Mansion, ĐS 7,KDC 13E,Ấp 5,PP,BC, TP.HCM', 'result': {'province': 'Hồ Chí Minh', 'district': '', 'ward': ''}, '_parsed': {'province': 'Thanh Hóa', 'district': '5', 'ward': None}}
+{'text': 'Phố Tân Mỹ Thị trấn Me, Gia Viễn, Ninh Bình', 'result': {'province': 'Ninh Bình', 'district': 'Gia Viễn', 'ward': 'Me'}, '_parsed': {'province': 'Ninh Bình', 'district': 'Gia Viễn', 'ward': 'Tấn Mỹ'}}
+{'text': '31B Sư Vạn Hạnh, Phường 3 Quận 10, TP. Hồ Chí Minh', 'result': {'province': 'Hồ Chí Minh', 'district': '10', 'ward': '3'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '10', 'ward': 'Mỹ Phương'}}
+{'text': '191A Nguyễn Thị Định An Phú, Quận 2, Tp Hồ Chí Minh', 'result': {'province': 'Hồ Chí Minh', 'district': '2', 'ward': 'An Phú'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '2', 'ward': 'Định An'}}
+{'text': 'Khu 5, Ngô Quyền, Vĩnh Yên Vĩnh Phúc', 'result': {'province': 'Vĩnh Phúc', 'district': 'Vĩnh Yên', 'ward': 'Ngô Quyền'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': 'Bình Thạnh', 'ward': 'Vĩnh Phúc'}}
+{'text': 'Số 1410 Đường 30/4, Phường 12, Thành phố Vũng Tàu, Bà Rịa - Vũng Tàu.', 'result': {'province': 'Bà Rịa - Vũng Tàu', 'district': 'Vũng Tàu', 'ward': '12'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '6', 'ward': 'Thanh'}}
+{'text': 'F2B PhanVănTr P.5,GV,TP.Hồ Chí Minh', 'result': {'province': 'Hồ Chí Minh', 'district': '', 'ward': ''}, '_parsed': {'province': 'Hồ Chí Minh', 'district': 'Bình Thạnh', 'ward': None}}
+{'text': '7/3/4/16 Thành Thái Phường 14, Quận 10, TP. Hồ Chí Minh', 'result': {'province': 'Hồ Chí Minh', 'district': '10', 'ward': '14'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '10', 'ward': 'Thái Phương'}}
+{'text': '820/12 Hậu Giang, Phường 12 Quận 6, TP. Hồ Chí Minh', 'result': {'province': 'Hồ Chí Minh', 'district': '6', 'ward': '12'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '6', 'ward': None}}
+{'text': 'Liên Minh,,TỉnhThái Nguyên', 'result': {'district': '', 'ward': 'Liên Minh', 'province': 'Thái Nguyên'}, '_parsed': {'province': 'Thái Nguyên', 'district': 'Thái Nguyên', 'ward': 'Liên Minh'}}
+{'text': 'X Bình Thuận H.Tây Son Tỉnh Bình Định', 'result': {'district': 'Tây Sơn', 'ward': 'Bình Thuận', 'province': 'Bình Định'}, '_parsed': {'province': 'Bình Thuận', 'district': 'Sơn Tịnh', 'ward': 'Tịnh Bình'}}
+{'text': ' Chợ Chu, , T Thái Nguyên', 'result': {'district': '', 'ward': 'Chợ Chu', 'province': 'Thái Nguyên'}, '_parsed': {'province': 'Thái Nguyên', 'district': 'Thái Nguyên', 'ward': 'Chợ Chu'}}
+{'text': 'Hải Ba  Hải Lăng ', 'result': {'district': 'Hải Lăng', 'ward': 'Hải Ba', 'province': ''}, '_parsed': {'province': 'Quảng Trị', 'district': 'Hải Lăng', 'ward': None}}
+{'text': ' Huyện Cẩm Thủy Tỉnh Thanh Hóa', 'result': {'district': 'Cẩm Thủy', 'ward': '', 'province': 'Thanh Hóa'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Cam Thủy'}}
+{'text': 'Phường Phú Lợi  TBình Dương', 'result': {'district': '', 'ward': 'Phú Lợi', 'province': 'Bình Dương'}, '_parsed': {'province': None, 'district': None, 'ward': 'Phương Phú'}}
+{'text': 'Thị Trấn Yên Bình  Yên Bình T Yên Bái', 'result': {'district': 'Yên Bình', 'ward': 'Yên Bình', 'province': 'Yên Bái'}, '_parsed': {'province': 'Yên Bái', 'district': 'Trấn Yên', 'ward': None}}
+{'text': 'XãBù Gia Mập,,T Bình Phước', 'result': {'district': '', 'ward': 'Bù Gia Mập', 'province': 'Bình Phước'}, '_parsed': {'province': 'Bình Phước', 'district': 'Bù Gia Mập', 'ward': 'Bù Gia Mập'}}
+{'text': ', H Nam Trực, Nam Đị8nh', 'result': {'district': 'Nam Trực', 'ward': '', 'province': 'Nam Định'}, '_parsed': {'province': 'Nam Định', 'district': 'Nam Trực', 'ward': 'Nam Hải'}}
+{'text': ' Huyện Khánh Sơn TKhánh Hòa', 'result': {'district': 'Khánh Sơn', 'ward': '', 'province': 'Khánh Hòa'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Khánh Sơn'}}
+{'text': 'XTân Thạnh, hAn Minh ', 'result': {'district': 'An Minh', 'ward': 'Tân Thạnh', 'province': ''}, '_parsed': {'province': 'Bắc Giang', 'district': 'Lạng Giang', 'ward': 'Tân Thanh'}}
+{'text': 'XãQuỳn1 Lâm, H. Quỳnh Phụ,  Thai Bình', 'result': {'district': 'Quỳnh Phụ', 'ward': 'Quỳnh Lâm', 'province': 'Thái Bình'}, '_parsed': {'province': 'Thái Bình', 'district': 'Quỳnh Phụ', 'ward': 'Lâm'}}
+{'text': 'X.Nà Tấu, , T.Điện Biên', 'result': {'district': '', 'ward': 'Nà Tấu', 'province': 'Điện Biên'}, '_parsed': {'province': 'Điện Biên', 'district': 'Điện Biên', 'ward': 'Nà Tấu'}}
+{'text': 'P.tự Anm T.PhốBuôn Ma Thuột, T. Đắk Lăk', 'result': {'district': 'Buôn Ma Thuột', 'ward': 'Tự An', 'province': 'Đắk Lắk'}, '_parsed': {'province': 'Đắk Lắk', 'district': 'Lắk', 'ward': None}}
+{'text': ', HuyệnChâu Thành, TỉnhTiền Giang', 'result': {'district': 'Châu Thành', 'ward': '', 'province': 'Tiền Giang'}, '_parsed': {'province': 'Đồng Tháp', 'district': 'Châu Thành', 'ward': None}}
+{'text': ' tPPhổ Yên Tỉnh Thái Nguyên', 'result': {'district': 'Phổ Yên', 'ward': '', 'province': 'Thái Nguyên'}, '_parsed': {'province': 'Thái Nguyên', 'district': 'Thái Nguyên', 'ward': 'Yên Tĩnh'}}
+{'text': 'X. Hà Hồi H. Thường Tin TPHàNội', 'result': {'district': 'Thường Tín', 'ward': 'Hà Hồi', 'province': 'Hà Nội'}, '_parsed': {'province': 'Hà Nội', 'district': 'Thường Tín', 'ward': None}}
+{'text': ' Huyện Hiêp Hòa Bắc Giang', 'result': {'district': 'Hiệp Hòa', 'ward': '', 'province': 'Bắc Giang'}, '_parsed': {'province': 'Bắc Giang', 'district': 'Bắc Giang', 'ward': 'Hiệp Hoà'}}
+{'text': 'Sơn Thủy T Quảng Bình', 'result': {'district': '', 'ward': 'Sơn Thủy', 'province': 'Quảng Bình'}, '_parsed': {'province': 'Quảng Bình', 'district': 'Lệ Thủy', 'ward': 'Sơn Thủy'}}
+{'text': 'Xan Tiến, H. An Lão, ', 'result': {'district': 'An Lão', 'ward': 'An Tiến', 'province': ''}, '_parsed': {'province': 'Hải Phòng', 'district': 'An Lão', 'ward': 'An Tiến'}}
+{'text': 'X. HoDng Quỳ,,9hanh Hóa', 'result': {'district': '', 'ward': 'Hoằng Quỳ', 'province': 'Thanh Hóa'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Quy Nhơn', 'ward': 'Hoằng Quý'}}
+{'text': 'X.Tân Tiến,H.Đồng Phú,', 'result': {'district': 'Đồng Phú', 'ward': 'Tân Tiến', 'province': ''}, '_parsed': {'province': 'Tiền Giang', 'district': 'Đồng Phú', 'ward': 'Tân Tiến'}}
+{'text': 'FHim Lam   Điện Biê', 'result': {'district': '', 'ward': 'Him Lam', 'province': 'Điện Biên'}, '_parsed': {'province': 'Điện Biên', 'district': None, 'ward': 'Lam Điền'}}
+{'text': 'PHoà Quý Q.ngũ Hành sơn Đà Nẵng', 'result': {'district': 'Ngũ Hành Sơn', 'ward': 'Hoà Quý', 'province': 'Đà Nẵng'}, '_parsed': {'province': 'Đà Nẵng', 'district': 'Thanh Sơn', 'ward': 'Hạnh Sơn'}}
+{'text': 'XãV Ninh, Kiên Xương,', 'result': {'district': 'Kiến Xương', 'ward': 'Vũ Ninh', 'province': ''}, '_parsed': {'province': 'Tây Ninh', 'district': 'Kiến Xương', 'ward': None}}
+{'text': ' TP Biên Hòa TỉnhĐyng Nai', 'result': {'district': 'Biên Hòa', 'ward': '', 'province': 'Đồng Nai'}, '_parsed': {'province': 'Đồng Nai', 'district': 'Biên Hòa', 'ward': 'Hòa Tịnh'}}
+{'text': ' H.Bắc Mê TỉnhHà Giang', 'result': {'district': 'Bắc Mê', 'ward': '', 'province': 'Hà Giang'}, '_parsed': {'province': 'Hà Giang', 'district': 'Hà Giang', 'ward': None}}
+{'text': 'X Quỳnh Nuyên,,T. Thái Bình', 'result': {'district': '', 'ward': 'Quỳnh Nguyên', 'province': 'Thái Bình'}, '_parsed': {'province': 'Thái Bình', 'district': 'Thái Bình', 'ward': 'Quỳnh Nguyên'}}
+{'text': 'XVnh Hung, , T.Thanh Hóa', 'result': {'district': '', 'ward': 'Vĩnh Hùng', 'province': 'Thanh Hóa'}, '_parsed': {'province': 'Tiền Giang', 'district': 'Cai Lậy', 'ward': 'Thanh Hòa'}}
+{'text': 'X.Tăng Thanh, H Yên Thành, ', 'result': {'district': 'Yên Thành', 'ward': 'Tăng Thành', 'province': ''}, '_parsed': {'province': 'Bắc Giang', 'district': 'Lạng Giang', 'ward': 'Tân Thanh'}}
+{'text': 'XãTrung Lập,  Vĩnh Bảo,7 ', 'result': {'district': 'Vĩnh Bảo', 'ward': 'Trung Lập', 'province': ''}, '_parsed': {'province': 'Trà Vinh', 'district': 'Vĩnh Bảo', 'ward': 'Trung Lập'}}
+{'text': 'Phường Ngoc Thụy  Thành phốHà Nội', 'result': {'district': '', 'ward': 'Ngọc Thụy', 'province': 'Hà Nội'}, '_parsed': {'province': 'Hà Nội', 'district': None, 'ward': 'Thủy Thanh'}}
+{'text': ', Huyện Maỹ Lộc, TỉnhD Nam Định', 'result': {'district': 'Mỹ Lộc', 'ward': '', 'province': 'Nam Định'}, '_parsed': {'province': 'Nam Định', 'district': 'Nam Định', 'ward': 'Mỹ Lộc'}}
+{'text': 'TT Qu7 Nhất,,Tỉnh Nam Định', 'result': {'district': '', 'ward': 'Quỹ Nhất', 'province': 'Nam Định'}, '_parsed': {'province': 'Nam Định', 'district': 'Nam Định', 'ward': 'Quỹ Nhất'}}
+{'text': 'QX.Tân Hưng Tây, Ph8 Tân,', 'result': {'district': 'Phú Tân', 'ward': 'Tân Hưng Tây', 'province': ''}, '_parsed': {'province': 'Long An', 'district': 'Phú Tân', 'ward': 'Tân Hưng Tây'}}
+{'text': 'X.Phong Dụ, , Quảng Ninh', 'result': {'district': '', 'ward': 'Phong Dụ', 'province': 'Quảng Ninh'}, '_parsed': {'province': 'Quảng Ninh', 'district': 'Quảng Ninh', 'ward': 'Phong Dụ'}}
+{'text': 'XãPhú Hưng  TBến tre', 'result': {'district': '', 'ward': 'Phú Hưng', 'province': 'Bến Tre'}, '_parsed': {'province': 'Bến Tre', 'district': 'Bến Tre', 'ward': 'Phú Hưng'}}
+{'text': 'XAn Thủy Huyện Lệe Thủy TQuảng Bình', 'result': {'district': 'Lệ Thủy', 'ward': 'An Thủy', 'province': 'Quảng Bình'}, '_parsed': {'province': 'Quảng Bình', 'district': 'Quang Bình', 'ward': 'Xuân Thủy'}}
+{'text': 'XBình PhúN  Càng Long, T.u trà Vinh', 'result': {'district': 'Càng Long', 'ward': 'Bình Phú', 'province': 'Trà Vinh'}, '_parsed': {'province': 'Trà Vinh', 'district': 'Càng Long', 'ward': 'Càng Long'}}
+{'text': 'XHòa Bqc, HDi Linh, ', 'result': {'district': 'Di Linh', 'ward': 'Hòa Bắc', 'province': ''}, '_parsed': {'province': 'Lâm Đồng', 'district': 'Di Linh', 'ward': None}}
+{'text': ' Cộng Hòa,,TỉnhHaOi Dương', 'result': {'district': '', 'ward': 'Cộng Hòa', 'province': 'Hải Dương'}, '_parsed': {'province': 'Hoà Bình', 'district': 'Kim Thành', 'ward': 'Cộng Hòa'}}
+{'text': ' HBảo Lâm 8 Cao Bằng', 'result': {'district': 'Bảo Lâm', 'ward': '', 'province': 'Cao Bằng'}, '_parsed': {'province': 'Cao Bằng', 'district': 'Cao Bằng', 'ward': 'Bảo Lâm'}}
+{'text': ' An Lowng Phú Giáo TBinh Dương', 'result': {'district': 'Phú Giáo', 'ward': 'An Long', 'province': 'Bình Dương'}, '_parsed': {'province': 'Bình Dương', 'district': 'Phú Giáo', 'ward': 'Long Phú'}}
+{'text': ' Hải An  Hải Lăng TQdung trị', 'result': {'district': 'Hải Lăng', 'ward': 'Hải An', 'province': 'Quảng Trị'}, '_parsed': {'province': 'Quảng Trị', 'district': 'Hải Lăng', 'ward': None}}
+{'text': 'Thị trấn Hai Riêng H Sông Hinh ', 'result': {'district': 'Sông Hinh', 'ward': 'Hai Riêng', 'province': ''}, '_parsed': {'province': 'Phú Yên', 'district': 'Sông Hinh', 'ward': 'Hai Riêng'}}
+{'text': 'X. Diễn Thành Huyện Diên Châu ', 'result': {'district': 'Diễn Châu', 'ward': 'Diễn Thành', 'province': ''}, '_parsed': {'province': 'Khánh Hòa', 'district': 'Diễn Châu', 'ward': 'Diên Thạnh'}}
+{'text': ',Bảo Lâ.,Tỉnh Cao Bằng', 'result': {'district': 'Bảo Lâm', 'ward': '', 'province': 'Cao Bằng'}, '_parsed': {'province': 'Cao Bằng', 'district': 'Cao Bằng', 'ward': 'Bao La'}}
+{'text': 'Hôno Sỹ  Tỉnh Cao Bằng', 'result': {'district': '', 'ward': 'Hồng Sỹ', 'province': 'Cao Bằng'}, '_parsed': {'province': 'Cao Bằng', 'district': 'Cao Bằng', 'ward': None}}
+{'text': 'X. Hành Tín Tây  T.Quảng Ngãi', 'result': {'district': '', 'ward': 'Hành Tín Tây', 'province': 'Quảng Ngãi'}, '_parsed': {'province': 'Quảng Ngãi', 'district': 'Quảng Ngãi', 'ward': 'Hành Tín Tây'}}
+{'text': 'F An lac Chí Linh Tỉnh Hải Dương', 'result': {'district': 'Chí Linh', 'ward': 'An Lạc', 'province': 'Hải Dương'}, '_parsed': {'province': 'Hải Dương', 'district': 'Hải Dương', 'ward': 'Tĩnh Hải'}}
+{'text': ', HXuân Lộc,  Đồng Nai', 'result': {'district': 'Xuân Lộc', 'ward': '', 'province': 'Đồng Nai'}, '_parsed': {'province': 'Đồng Nai', 'district': 'Xuân Lộc', 'ward': 'Đồng Lộc'}}
+{'text': ' Hòa Lợi,, Trà vinh', 'result': {'district': '', 'ward': 'Hòa Lợi', 'province': 'Trà Vinh'}, '_parsed': {'province': 'Trà Vinh', 'district': 'Trà Vinh', 'ward': 'Hòa Lợi'}}
+{'text': 'Phường Hiệ An, T.X.Kinh Môn, TỉnhHải Dương', 'result': {'district': 'Kinh Môn', 'ward': 'Hiệp An', 'province': 'Hải Dương'}, '_parsed': {'province': 'Hải Dương', 'district': 'Hải Dương', 'ward': None}}
+{'text': 'P4 T.Ph9ốĐông Hà ', 'result': {'district': 'Đông Hà', 'ward': '4', 'province': ''}, '_parsed': {'province': None, 'district': 'Đông Hà', 'ward': None}}
+{'text': ' T.PhôSông Công t. Thái Nguyên', 'result': {'district': 'Sông Công', 'ward': '', 'province': 'Thái Nguyên'}, '_parsed': {'province': 'Thái Nguyên', 'district': 'Thái Nguyên', 'ward': None}}
+{'text': 'F.07, Q6, ', 'result': {'district': '6', 'ward': '07', 'province': ''}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '6', 'ward': '07'}}
+{'text': 'P.Xuân Lam, Thuận Thành, T.Bắc Ninh', 'result': {'district': 'Thuận Thành', 'ward': 'Xuân Lâm', 'province': 'Bắc Ninh'}, '_parsed': {'province': 'Bắc Ninh', 'district': 'Thuận Thành', 'ward': 'Lâm'}}
+{'text': 'XãĐông h KBang TGia Lai', 'result': {'district': 'KBang', 'ward': 'Đông', 'province': 'Gia Lai'}, '_parsed': {'province': 'Gia Lai', 'district': 'KBang', 'ward': 'Ít Ong'}}
+{'text': ' Long Thắng, Huyn Lai ung, ', 'result': {'district': 'Lai Vung', 'ward': 'Long Thắng', 'province': ''}, '_parsed': {'province': 'Vĩnh Long', 'district': 'Lai Vung', 'ward': 'Long Thắng'}}
+{'text': ' Bằng Lng,,T.Bắc Kạn', 'result': {'district': '', 'ward': 'Bằng Lũng', 'province': 'Bắc Kạn'}, '_parsed': {'province': 'Bắc Kạn', 'district': 'Bắc Kạn', 'ward': 'Bằng Lũng'}}
+{'text': ' HuyệnThanh Miện Tỉnh Hải Dương', 'result': {'district': 'Thanh Miện', 'ward': '', 'province': 'Hải Dương'}, '_parsed': {'province': 'Hải Dương', 'district': 'Hải Dương', 'ward': 'Thanh Miện'}}
+{'text': 'X. Tân An, HuyệnThnh Hà, ', 'result': {'district': 'Thanh Hà', 'ward': 'Tân An', 'province': ''}, '_parsed': {'province': 'Đồng Nai', 'district': 'Vĩnh Cửu', 'ward': 'Tân An'}}
+{'text': 'XãtrBung Thanh,,TThanh Hóa', 'result': {'district': '', 'ward': 'Trung Thành', 'province': 'Thanh Hóa'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Thanh Hóa', 'ward': 'Quảng Thành'}}
+{'text': 'vĩnh Hưng, , Long An', 'result': {'district': '', 'ward': 'Vĩnh Hưng', 'province': 'Long An'}, '_parsed': {'province': 'Long An', 'district': 'Vĩnh Hưng', 'ward': 'Vĩnh Hưng'}}
+{'text': 'Phường 04,,Thành phốHồ Chi Minh', 'result': {'district': '', 'ward': '04', 'province': 'Hồ Chí Minh'}, '_parsed': {'province': 'Hồ Chí Minh', 'district': '4', 'ward': None}}
+{'text': ',HPhú Bình, thái Nguyên', 'result': {'district': 'Phú Bình', 'ward': '', 'province': 'Thái Nguyên'}, '_parsed': {'province': 'Thái Nguyên', 'district': 'Thái Nguyên', 'ward': 'Nguyễn Thái Bình'}}
+{'text': 'XNam Cát, HuyệnNam đàn, ', 'result': {'district': 'Nam Đàn', 'ward': 'Nam Cát', 'province': ''}, '_parsed': {'province': 'Nghệ An', 'district': 'Nam Đàn', 'ward': 'Nam Cát'}}
+{'text': 'X My Thành Bac, HuyệnCai Lậy, ', 'result': {'district': 'Cai Lậy', 'ward': 'Mỹ Thành Bắc', 'province': ''}, '_parsed': {'province': 'Tiền Giang', 'district': 'Cai Lậy', 'ward': 'Mỹ Thành Bắc'}}
+{'text': 'X Bình Hi, , T.Quảcg Nam', 'result': {'district': '', 'ward': 'Bình Hải', 'province': 'Quảng Nam'}, '_parsed': {'province': 'Thái Bình', 'district': 'Tân Bình', 'ward': None}}
+{'text': ' Khả cửu, H. Thanh Srn, ', 'result': {'district': 'Thanh Sơn', 'ward': 'Khả Cửu', 'province': ''}, '_parsed': {'province': 'Phú Thọ', 'district': 'Thanh Sơn', 'ward': 'Khả Cửu'}}
+{'text': ' HuyệnĐắk Tô T. KonTum', 'result': {'district': 'Đắk Tô', 'ward': '', 'province': 'Kon Tum'}, '_parsed': {'province': 'Kon Tum', 'district': 'Kon Tum', 'ward': 'Đắk Tô'}}
+{'text': 'Xã Đông cường, h.Đông Hưng, ', 'result': {'district': 'Đông Hưng', 'ward': 'Đông Cường', 'province': ''}, '_parsed': {'province': 'Đồng Nai', 'district': 'Đông Hưng', 'ward': 'Đông Cường'}}
+{'text': 'XTrung Nghĩa, , THưng Yên', 'result': {'district': '', 'ward': 'Trung Nghĩa', 'province': 'Hưng Yên'}, '_parsed': {'province': 'Hưng Yên', 'district': 'Hưng Yên', 'ward': 'Trung Nghĩa'}}
+{'text': 'X. Hải Minh,,N5am Định', 'result': {'district': '', 'ward': 'Hải Minh', 'province': 'Nam Định'}, '_parsed': {'province': 'Nam Định', 'district': '5', 'ward': 'Hải Minh'}}
+{'text': 'X.Đề Thám  T.Lạng Sơn', 'result': {'district': '', 'ward': 'Đề Thám', 'province': 'Lạng Sơn'}, '_parsed': {'province': 'Lạng Sơn', 'district': 'Lạng Sơn', 'ward': None}}
+{'text': 'PhườngHà Mãn, T.X.Thuận Thành, ', 'result': {'district': 'Thuận Thành', 'ward': 'Hà Mãn', 'province': ''}, '_parsed': {'province': 'Bắc Ninh', 'district': 'Thuận Thành', 'ward': 'Hà Mãn'}}
+{'text': ' Đông Htòa Phu Yên', 'result': {'district': 'Đông Hòa', 'ward': '', 'province': 'Phú Yên'}, '_parsed': {'province': 'Sơn La', 'district': 'Phù Yên', 'ward': 'Huy Hạ'}}
+{'text': ' Tam Amnh NZm  Núi Thành TQuảng Nam', 'result': {'district': 'Núi Thành', 'ward': 'Tam Anh Nam', 'province': 'Quảng Nam'}, '_parsed': {'province': 'Quảng Nam', 'district': 'Núi Thành', 'ward': None}}
+{'text': 'X Vân Du, , Phú Thọ', 'result': {'district': '', 'ward': 'Vân Du', 'province': 'Phú Thọ'}, '_parsed': {'province': 'Phú Thọ', 'district': 'Phú Thọ', 'ward': 'Vân Du'}}
+{'text': 'P. Phong CNốc Th,ị xãQuảng Yên t. Quảng Ninh', 'result': {'district': 'Quảng Yên', 'ward': 'Phong Cốc', 'province': 'Quảng Ninh'}, '_parsed': {'province': 'Quảng Ninh', 'district': 'Quảng Ninh', 'ward': 'Quang Yên'}}
+{'text': 'X.An Thuận, , TBến Tre', 'result': {'district': '', 'ward': 'An Thuận', 'province': 'Bến Tre'}, '_parsed': {'province': 'Bến Tre', 'district': 'Bến Tre', 'ward': 'An Thuận'}}
+{'text': ', ThăngFBìh,T. Quảng Nam', 'result': {'district': 'Thăng Bình', 'ward': '', 'province': 'Quảng Nam'}, '_parsed': {'province': 'Quảng Nam', 'district': 'Nam Giang', 'ward': 'Nam Quang'}}
+{'text': 'TT Đạ Tẻh, , T. Lâm Đồng', 'result': {'district': '', 'ward': 'Đạ Tẻh', 'province': 'Lâm Đồng'}, '_parsed': {'province': 'Lâm Đồng', 'district': 'Đạ Tẻh', 'ward': 'Đạ Tẻh'}}
+{'text': 'TT Hội An,,TAn Giang', 'result': {'district': '', 'ward': 'Hội An', 'province': 'An Giang'}, '_parsed': {'province': 'An Giang', 'district': 'Hội An', 'ward': 'Trần Hợi'}}
+{'text': 'X.H Mỗ, Đan PhTượng,', 'result': {'district': 'Đan Phượng', 'ward': 'Hạ Mỗ', 'province': ''}, '_parsed': {'province': None, 'district': 'Đan Phượng', 'ward': None}}
+{'text': 'Thị Trấn Kẻ Sặt H.Binh giang THải Dưong', 'result': {'district': 'Bình Giang', 'ward': 'Kẻ Sặt', 'province': 'Hải Dương'}, '_parsed': {'province': 'Hải Dương', 'district': 'Bình Giang', 'ward': None}}
+{'text': 'X.Tân Son,hchợ QMới,', 'result': {'district': 'Chợ Mới', 'ward': 'Tân Sơn', 'province': ''}, '_parsed': {'province': 'Sơn La', 'district': 'Chợ Mới', 'ward': 'Tân Sơn'}}
+{'text': 'X Tvực Đạo, , Nam Định', 'result': {'district': '', 'ward': 'Trực Đạo', 'province': 'Nam Định'}, '_parsed': {'province': 'Nam Định', 'district': 'Nam Định', 'ward': 'Trực Đạo'}}
+{'text': 'Thị trấn Tân Phong, , TThanh Hóa', 'result': {'district': '', 'ward': 'Tân Phong', 'province': 'Thanh Hóa'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Tân Phong'}}
+{'text': 'X Đương Hoa  TQuảng Ninh', 'result': {'district': '', 'ward': 'Đường Hoa', 'province': 'Quảng Ninh'}, '_parsed': {'province': 'Quảng Ninh', 'district': 'Quảng Ninh', 'ward': None}}
+{'text': 'XMiền Đồi,LaZc Sơn,', 'result': {'district': 'Lạc Sơn', 'ward': 'Miền Đồi', 'province': ''}, '_parsed': {'province': 'Sơn La', 'district': 'Lạc Sơn', 'ward': 'Miền Đồi'}}
+{'text': 'Xã Tam Xuân I Huyệnúi Thành Quảng Nam', 'result': {'district': 'Núi Thành', 'ward': 'Tam Xuân I', 'province': 'Quảng Nam'}, '_parsed': {'province': 'Quảng Nam', 'district': 'Núi Thành', 'ward': 'Thanh Quang'}}
+{'text': 'XLa Sơn H. Binh lục ', 'result': {'district': 'Bình Lục', 'ward': 'La Sơn', 'province': ''}, '_parsed': {'province': None, 'district': 'Bình Lục', 'ward': 'Bình Lư'}}
+{'text': 'F. Điện Nam Bắc, x TQuảng Nam', 'result': {'district': '', 'ward': 'Điện Nam Bắc', 'province': 'Quảng Nam'}, '_parsed': {'province': 'Quảng Nam', 'district': 'Điện Bàn', 'ward': 'Điện Nam Bắc'}}
+{'text': 'Bình Sa HuyệnThăng Bình ', 'result': {'district': 'Thăng Bình', 'ward': 'Bình Sa', 'province': ''}, '_parsed': {'province': 'Quảng Nam', 'district': 'Thăng Bình', 'ward': None}}
+{'text': 'XãGia Vượng, Gia Viễn, ', 'result': {'district': 'Gia Viễn', 'ward': 'Gia Vượng', 'province': ''}, '_parsed': {'province': 'Ninh Bình', 'district': 'Gia Viễn', 'ward': 'Gia Vượng'}}
+{'text': 'Thị trấnSông Đốc, , TnhCà Mau', 'result': {'district': '', 'ward': 'Sông Đốc', 'province': 'Cà Mau'}, '_parsed': {'province': 'Cà Mau', 'district': 'Cà Mau', 'ward': 'Sông Đốc'}}
+{'text': ',H.Trảng Bom,Đồng Nai', 'result': {'district': 'Trảng Bom', 'ward': '', 'province': 'Đồng Nai'}, '_parsed': {'province': 'Đồng Nai', 'district': 'Trảng Bom', 'ward': 'Trảng Bom'}}
+{'text': 'X.Yên Phong  Tỉnh Bắc Kạn', 'result': {'district': '', 'ward': 'Yên Phong', 'province': 'Bắc Kạn'}, '_parsed': {'province': 'Bắc Kạn', 'district': 'Bắc Kạn', 'ward': 'Yên Phong'}}
+{'text': 'X.SRó  Kông Chro T.Gia Lai', 'result': {'district': 'Kông Chro', 'ward': 'SRó', 'province': 'Gia Lai'}, '_parsed': {'province': 'Gia Lai', 'district': 'Kông Chro', 'ward': None}}
+{'text': 'X Tân Thanh Huyện Lang Giang ', 'result': {'district': 'Lạng Giang', 'ward': 'Tân Thanh', 'province': ''}, '_parsed': {'province': 'Bắc Giang', 'district': 'Lạng Giang', 'ward': 'Tân Thanh'}}
+{'text': 'X. Sơn Hv HSơn Hoa Tỉnh Phú Yên', 'result': {'district': 'Sơn Hòa', 'ward': 'Sơn Hội', 'province': 'Phú Yên'}, '_parsed': {'province': 'Phú Yên', 'district': 'Phù Yên', 'ward': 'Hòa Tịnh'}}
+{'text': 'Xã Bản My H..Hoàng Su Phì T.Hà Giang', 'result': {'district': 'Hoàng Su Phì', 'ward': 'Bản Máy', 'province': 'Hà Giang'}, '_parsed': {'province': 'Hà Giang', 'district': 'Hoàng Su Phì', 'ward': 'Ân Mỹ'}}
+{'text': 'Công Hòa H.Kim Thành ', 'result': {'district': 'Kim Thành', 'ward': 'Cộng Hòa', 'province': ''}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Kim Thành', 'ward': None}}
+{'text': ' H.Văn Giang Tỉnh Hưng Yê0', 'result': {'district': 'Văn Giang', 'ward': '', 'province': 'Hưng Yên'}, '_parsed': {'province': 'Ninh Bình', 'district': 'Ninh Bình', 'ward': 'Vân Giang'}}
+{'text': '  Chí Linh  Hải Dương', 'result': {'district': 'Chí Linh', 'ward': '', 'province': 'Hải Dương'}, '_parsed': {'province': 'Hải Dương', 'district': 'Hải Dương', 'ward': 'Linh Hải'}}
+{'text': ' eăn Tiến, Yên Lạc, vĩnh P0húc', 'result': {'district': 'Yên Lạc', 'ward': 'Văn Tiến', 'province': 'Vĩnh Phúc'}, '_parsed': {'province': 'Vĩnh Phúc', 'district': 'An Lão', 'ward': 'An Tiến'}}
+{'text': 'F. An Phú T.X. Tịnh Biên T.An Giang', 'result': {'district': 'Tịnh Biên', 'ward': 'An Phú', 'province': 'An Giang'}, '_parsed': {'province': 'An Giang', 'district': 'Tịnh Biên', 'ward': None}}
+{'text': 'X.Cẩm Hoàng,,T. Hải Dươnwg', 'result': {'district': '', 'ward': 'Cẩm Hoàng', 'province': 'Hải Dương'}, '_parsed': {'province': 'Hải Dương', 'district': 'Hải Dương', 'ward': 'Cẩm Hoàng'}}
+{'text': 'Xã 7Sơn Hà HuyệnNho Quan Tinh Ninh Bình', 'result': {'district': 'Nho Quan', 'ward': 'Sơn Hà', 'province': 'Ninh Bình'}, '_parsed': {'province': 'Ninh Bình', 'district': 'Ninh Bình', 'ward': 'Nho Quan'}}
+{'text': 'Xthịnh Vượng,A , TG.Cao băng', 'result': {'district': '', 'ward': 'Thịnh Vượng', 'province': 'Cao Bằng'}, '_parsed': {'province': 'Cao Bằng', 'district': 'Cao Bằng', 'ward': 'Vương'}}
+{'text': 'Diên Thạnh,,T Khabnh Hòa', 'result': {'district': '', 'ward': 'Diên Thạnh', 'province': 'Khánh Hòa'}, '_parsed': {'province': 'Khánh Hòa', 'district': 'Khánh Sơn', 'ward': 'Diên Thạnh'}}
+{'text': 'X.Việt Hồng, , TrHà Giang', 'result': {'district': '', 'ward': 'Việt Hồng', 'province': 'Hà Giang'}, '_parsed': {'province': 'Hà Giang', 'district': 'Hà Giang', 'ward': 'Việt Hồng'}}
+{'text': ', H Duy Xuyên, T.Quảng Nam', 'result': {'district': 'Duy Xuyên', 'ward': '', 'province': 'Quảng Nam'}, '_parsed': {'province': 'Quảng Nam', 'district': 'Duy Xuyên', 'ward': 'Duy Phú'}}
+{'text': 'Đứ Lợi,H Mộ Đức,TỉnhQuản Ngãi', 'result': {'district': 'Mộ Đức', 'ward': 'Đức Lợi', 'province': 'Quảng Ngãi'}, '_parsed': {'province': 'Quảng Ngãi', 'district': 'Mộ Đức', 'ward': 'Đu'}}
+{'text': 'X Song Lộc H.Châu Thành ', 'result': {'district': 'Châu Thành', 'ward': 'Song Lộc', 'province': ''}, '_parsed': {'province': 'Đồng Tháp', 'district': 'Châu Thành', 'ward': None}}
+{'text': 'X. Bản Nguyen,HuyệnLâm Thao,', 'result': {'district': 'Lâm Thao', 'ward': 'Bản Nguyên', 'province': ''}, '_parsed': {'province': 'Thái Nguyên', 'district': 'Lâm Thao', 'ward': 'Bản Nguyên'}}
+{'text': 'XThạch Xuâ,Thạch Hà,T. Hà Tĩnh', 'result': {'district': 'Thạch Hà', 'ward': 'Thạch Xuân', 'province': 'Hà Tĩnh'}, '_parsed': {'province': 'Hà Tĩnh', 'district': 'Thạch Hà', 'ward': None}}
+{'text': ',H.Tuy An,Tinh Phú yên', 'result': {'district': 'Tuy An', 'ward': '', 'province': 'Phú Yên'}, '_parsed': {'province': 'Sơn La', 'district': 'Phù Yên', 'ward': 'Huy Hạ'}}
+{'text': 'x. Văn Cẩs HuyệnHung Hà Tthái Bình', 'result': {'district': 'Hưng Hà', 'ward': 'Văn Cẩm', 'province': 'Thái Bình'}, '_parsed': {'province': 'Thái Bình', 'district': 'Thái Bình', 'ward': 'Hà Thái'}}
+{'text': ', Mường La,  sơn La', 'result': {'district': 'Mường La', 'ward': '', 'province': 'Sơn La'}, '_parsed': {'province': 'Sơn La', 'district': 'Bình Lục', 'ward': 'La Sơn'}}
+{'text': ' Chương Dương, HuyệnĐôngHưng, ', 'result': {'district': 'Đông Hưng', 'ward': 'Chương Dương', 'province': ''}, '_parsed': {'province': 'Bình Dương', 'district': 'Đông Hưng', 'ward': 'Chương Dương'}}
+{'text': ' T.P Phan Rang-Tháp lhàm  Ninh Thuận', 'result': {'district': 'Phan Rang-Tháp Chàm', 'ward': '', 'province': 'Ninh Thuận'}, '_parsed': {'province': 'Ninh Thuận', 'district': 'Phan Rang-Tháp Chàm', 'ward': 'Phan'}}
+{'text': 'XTrung Kiên,,Tỉnh Vĩnh Phuúc', 'result': {'district': '', 'ward': 'Trung Kiên', 'province': 'Vĩnh Phúc'}, '_parsed': {'province': 'Vĩnh Phúc', 'district': 'Vinh', 'ward': 'Trung Kiên'}}
+{'text': 'X. Đông Lâm2, Huyen Tiền Hải, T.Thái Bình', 'result': {'district': 'Tiền Hải', 'ward': 'Đông Lâm', 'province': 'Thái Bình'}, '_parsed': {'province': 'Gia Lai', 'district': 'KBang', 'ward': 'Đông'}}
+{'text': ' Đức Lĩnh,Vũ Quang,', 'result': {'district': 'Vũ Quang', 'ward': 'Đức Lĩnh', 'province': ''}, '_parsed': {'province': 'Bình Thuận', 'district': 'Vũ Quang', 'ward': 'Đức Lĩnh'}}
+{'text': ' Yn phú, HBắc Mê, TỉnhV Hà giang', 'result': {'district': 'Bắc Mê', 'ward': 'Yên Phú', 'province': 'Hà Giang'}, '_parsed': {'province': 'Hà Giang', 'district': 'Hà Giang', 'ward': 'Tịnh Hà'}}
+{'text': 'Xuân Tân t.P Long Khánh ', 'result': {'district': 'Long Khánh', 'ward': 'Xuân Tân', 'province': ''}, '_parsed': {'province': 'Đồng Nai', 'district': 'Long Khánh', 'ward': None}}
+{'text': ' Thái Ha, HBa Vì, T.pHNội', 'result': {'district': 'Ba Vì', 'ward': 'Thái Hòa', 'province': 'Hà Nội'}, '_parsed': {'province': 'Thái Bình', 'district': 'Hải Hà', 'ward': None}}
+{'text': 'X.Phước Hiệp  Tỉnh Bến Tre', 'result': {'district': '', 'ward': 'Phước Hiệp', 'province': 'Bến Tre'}, '_parsed': {'province': 'Bến Tre', 'district': 'Bến Tre', 'ward': 'Phước Hiệp'}}
+{'text': 'TTĐức An Huyện Đắk SongTỉnhĐắk Nông', 'result': {'district': 'Đắk Song', 'ward': 'Đức An', 'province': 'Đắk Nông'}, '_parsed': {'province': 'Đắk Nông', 'district': 'Đắk Song', 'ward': None}}
+{'text': ',H.Hoài ân,TBình Dịnh', 'result': {'district': 'Hoài Ân', 'ward': '', 'province': 'Bình Định'}, '_parsed': {'province': 'An Giang', 'district': 'Tịnh Biên', 'ward': 'Ân Phú'}}
+{'text': 'X. Thanh Phongjc , Tỉnhthanh hóa', 'result': {'district': '', 'ward': 'Thanh Phong', 'province': 'Thanh Hóa'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Thạnh Hóa', 'ward': 'Thanh Phong'}}
+{'text': '  Bắc Trà My TỉnhQuảng NaHm', 'result': {'district': 'Bắc Trà My', 'ward': '', 'province': 'Quảng Nam'}, '_parsed': {'province': 'Quảng Nam', 'district': 'Bắc Trà My', 'ward': 'Trà My'}}
+{'text': 'xã Bình Trung,,TLạng Son', 'result': {'district': '', 'ward': 'Bình Trung', 'province': 'Lạng Sơn'}, '_parsed': {'province': 'Lạng Sơn', 'district': 'Bắc Sơn', 'ward': 'Bình Trung'}}
+{'text': 'Thi trấ Ea. Knốp,H. Ea Kar,', 'result': {'district': 'Ea Kar', 'ward': 'Ea Knốp', 'province': ''}, '_parsed': {'province': 'Đắk Lắk', 'district': 'Ea Kar', 'ward': None}}
+{'text': 'X.Nga Thanh hyện Nga son TỉnhThanhQ Hóa', 'result': {'district': 'Nga Sơn', 'ward': 'Nga Thanh', 'province': 'Thanh Hóa'}, '_parsed': {'province': 'Thanh Hóa', 'district': 'Nga Sơn', 'ward': 'Trung Thành'}}
+{'text': 'Phường Phú Mỹ, Thà6nh phố Thủ Dầu Một, TBình Dương', 'result': {'district': 'Thủ Dầu Một', 'ward': 'Phú Mỹ', 'province': 'Bình Dương'}, '_parsed': {'province': 'Bình Định', 'district': 'Thủ Dầu Một', 'ward': 'Phương Phú'}}
+{'text': ',Lệ Thủy,T quảng BìnKh', 'result': {'district': 'Lệ Thủy', 'ward': '', 'province': 'Quảng Bình'}, '_parsed': {'province': 'Quảng Bình', 'district': 'Lệ Thủy', 'ward': 'Sơn Thủy'}}
