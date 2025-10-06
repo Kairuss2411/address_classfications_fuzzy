@@ -1,10 +1,6 @@
 import json, re, unicodedata, difflib
 from functools import lru_cache
-try:
-    from rapidfuzz import fuzz
-    HAVE_RAPIDFUZZ = True
-except Exception:
-    HAVE_RAPIDFUZZ = False
+from fuzzy_utils import safe_fuzzy_ratio, approx_substring_score, approx_substring_score_cached, normalize_for_matching as fu_normalize_for_matching, remove_accents as fu_remove_accents
 from pathlib import Path
 # import pandas as pd
 # from IPython.display import display
@@ -32,6 +28,9 @@ REPLACE_QUICK = {
     "Tp.": "Thành phố",
     "TP.": "Thành phố",
     "tp.": "Thành phố",
+    "thành phố": "Thành phố",
+    "thanh pho": "Thành phố",
+    "tp": "Thành phố",
     "P.": "Phường",
     "p.": "Phường",
     "X.": "Xã",
@@ -68,6 +67,7 @@ REPLACE_QUICK = {
     "tp can tho": "Thành phố Cần Thơ",
     "Hà Gxiang": "Hà Giang",
     "ĐồGg Van": "Đồng Văn",
+
 }
 
 
@@ -153,8 +153,8 @@ wards = read_lines(WARD_TXT)
 # Hàm loại bỏ dấu tiếng Việt
 @lru_cache(maxsize=8192)
 def remove_accents(input_str):
-    nfkd_form = unicodedata.normalize('NFKD', input_str)
-    return ''.join([c for c in nfkd_form if not unicodedata.combining(c)])
+    # wrapper to keep compatibility: call fuzzy_utils' remove_accents
+    return fu_remove_accents(input_str)
 
 
 # expand REPLACE_QUICK at import time (best-effort)
@@ -163,13 +163,8 @@ expand_replace_quick_using_public(JSON_PATH)
 
 @lru_cache(maxsize=8192)
 def normalize_for_matching(s: str):
-    s = s or ''
-    s = s.lower()
-    s = remove_accents(s)
-    # remove punctuation
-    s = re.sub(r"[^0-9a-zA-Z\s]+", ' ', s)
-    s = re.sub(r"\s+", ' ', s).strip()
-    return s
+    # wrapper to keep compatibility: call fuzzy_utils' normalize
+    return fu_normalize_for_matching(s)
 
 
 def build_candidate_tokens(prov_map, dist_map, ward_map):
@@ -245,79 +240,6 @@ def token_set_similarity(a: str, b: str) -> float:
     inter = ta.intersection(tb)
     return 2.0 * len(inter) / (len(ta) + len(tb))
 
-
-def safe_fuzzy_ratio(a: str, b: str) -> float:
-    a = a or ''
-    b = b or ''
-    if HAVE_RAPIDFUZZ:
-        try:
-            return fuzz.token_sort_ratio(a, b) / 100.0
-        except Exception:
-            pass
-    # fallback to difflib quick ratio
-    try:
-        return difflib.SequenceMatcher(None, a, b).ratio()
-    except Exception:
-        return 0.0
-
-
-# cached fuzzy helper to avoid recomputing the same ratios many times
-@lru_cache(maxsize=32768)
-def _fuzzy_ratio_cached(a: str, b: str) -> float:
-    a = a or ''
-    b = b or ''
-    if HAVE_RAPIDFUZZ:
-        try:
-            return fuzz.token_sort_ratio(a, b) / 100.0
-        except Exception:
-            pass
-    try:
-        return difflib.SequenceMatcher(None, a, b).ratio()
-    except Exception:
-        return 0.0
-
-
-# redirect safe_fuzzy_ratio to the cached helper
-def safe_fuzzy_ratio(a: str, b: str) -> float:
-    return _fuzzy_ratio_cached(a or '', b or '')
-
-
-def approx_substring_score(candidate: str, text: str, window_slack=2) -> float:
-    """Return best fuzzy ratio of candidate against any substring of text.
-    Allows window_slack characters shorter/longer to handle spacing/noise.
-    """
-    if not candidate or not text:
-        return 0.0
-    cand = normalize_for_matching(candidate)
-    txt = normalize_for_matching(text)
-    L = len(cand.split())
-    # compare on raw chars as well
-    cand_chars = re.sub(r'\s+', '', cand)
-    txt_chars = re.sub(r'\s+', '', txt)
-    best = 0.0
-    # try substrings of txt_chars with lengths around candidate length
-    clen = len(cand_chars)
-    if clen == 0:
-        return 0.0
-    min_l = max(1, clen - window_slack)
-    max_l = clen + window_slack
-    for Lsub in range(min_l, max_l + 1):
-        if Lsub > len(txt_chars):
-            continue
-        for i in range(0, len(txt_chars) - Lsub + 1):
-            sub = txt_chars[i:i+Lsub]
-            score = safe_fuzzy_ratio(cand_chars, sub)
-            if score > best:
-                best = score
-                if best > 0.95:
-                    return best
-    return best
-
-
-# cache approx_substring_score to avoid recomputing
-@lru_cache(maxsize=32768)
-def approx_substring_score_cached(candidate: str, text: str, window_slack=2) -> float:
-    return approx_substring_score(candidate, text, window_slack)
 
 
 def best_candidate_by_token_set(candidates: dict, text_norm: str, min_score=0.5, restrict_to=None, token_weight: float = 0.65, mapping_context: dict = None):
