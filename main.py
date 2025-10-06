@@ -484,17 +484,19 @@ def parse_address(text, provinces, districts, wards, mappings=None):
     txt_norm = spell_correct_normalized(txt_norm, candidate_tokens)
     parts_norm = [spell_correct_normalized(pn, candidate_tokens) for pn in parts_norm]
 
-    # Early explicit district detection: if a district token appears verbatim in any part,
-    # prefer it (handles cases like '..., Cẩm Phả, Quảng Ninh' where district is explicit)
-    if not result.get('district'):
+    # Early explicit province/district detection: prefer exact token matches first,
+    # then conservative fuzzy matches. This ensures explicit mentions like
+    # 'Mỹ Tho, T.Giang' are honored before numeric heuristics (e.g., P3 -> Q10 overrides).
+    if not result.get('province') or not result.get('district'):
+        # exact matches (word-boundary preferred)
         for p in parts_norm:
             if not p:
                 continue
+            # try exact district match
             for kd in (dist_keys_sorted if 'dist_keys_sorted' in locals() else sorted(dist_map.keys(), key=len, reverse=True)):
                 try:
                     if re.search(r"\b" + re.escape(kd) + r"\b", p):
                         result['district'] = dist_map.get(kd)
-                        # set province if mapping exists
                         if district_to_province and kd in district_to_province:
                             result['province'] = district_to_province.get(kd)
                         break
@@ -504,8 +506,54 @@ def parse_address(text, provinces, districts, wards, mappings=None):
                         if district_to_province and kd in district_to_province:
                             result['province'] = district_to_province.get(kd)
                         break
-            if result.get('district'):
+            if result.get('province') and result.get('district'):
                 break
+            # try exact province match
+            if not result.get('province'):
+                for kp in (prov_keys_sorted if 'prov_keys_sorted' in locals() else sorted(prov_map.keys(), key=len, reverse=True)):
+                    try:
+                        if re.search(r"\b" + re.escape(kp) + r"\b", p):
+                            result['province'] = prov_map.get(kp)
+                            break
+                    except Exception:
+                        if kp in p:
+                            result['province'] = prov_map.get(kp)
+                            break
+            if result.get('province') and result.get('district'):
+                break
+
+        # conservative fuzzy fallback: only when exact not found, and require high confidence
+        if not result.get('province'):
+            for p in parts_norm:
+                best_k = None
+                best_sc = 0.0
+                for kp in (prov_keys_sorted if 'prov_keys_sorted' in locals() else sorted(prov_map.keys(), key=len, reverse=True)):
+                    ts = token_set_similarity(kp, p)
+                    fr = safe_fuzzy_ratio(kp, p)
+                    sc = 0.6 * ts + 0.4 * fr
+                    if sc > best_sc:
+                        best_sc = sc
+                        best_k = kp
+                if best_k and best_sc >= 0.90:
+                    result['province'] = prov_map.get(best_k)
+                    break
+
+        if not result.get('district'):
+            for p in parts_norm:
+                best_k = None
+                best_sc = 0.0
+                for kd in (dist_keys_sorted if 'dist_keys_sorted' in locals() else sorted(dist_map.keys(), key=len, reverse=True)):
+                    ts = token_set_similarity(kd, p)
+                    fr = safe_fuzzy_ratio(kd, p)
+                    sc = 0.6 * ts + 0.4 * fr
+                    if sc > best_sc:
+                        best_sc = sc
+                        best_k = kd
+                if best_k and best_sc >= 0.88:
+                    result['district'] = dist_map.get(best_k)
+                    if district_to_province and best_k in district_to_province and not result.get('province'):
+                        result['province'] = district_to_province.get(best_k)
+                    break
 
     # Early numeric ward detection in parts like 'Phường 3' or 'P.3'
     if not result.get('ward'):
@@ -1168,6 +1216,12 @@ def find_address(p:Path, debug=False, limit=None):
     mappings['dist_map'] = dist_map_pre
     mappings['ward_map'] = ward_map_pre
     mappings['candidate_tokens'] = candidate_tokens_pre
+    # prepare/clear per-run processing log
+    try:
+        with open('processing.log', 'w', encoding='utf-8') as _fl:
+            _fl.write('')
+    except Exception:
+        pass
     with open(p, 'r', encoding='utf-8') as f:
         listJson = json.load(f)
         total_items = len(listJson)
@@ -1177,7 +1231,28 @@ def find_address(p:Path, debug=False, limit=None):
                 break
             text = item.get("text", "")
             resultJson = item.get("result", {})
+            # time the parsing of this case
+            t0 = time.perf_counter()
             result = extract_address(text, provinces, districts, wards, resultJson, mappings=mappings)
+            t1 = time.perf_counter()
+            elapsed = t1 - t0
+            status = 'OK' if result.get("status") else 'FAIL'
+            # print per-case timing, status and parsed result
+            print(f"#{i}: {status} - {elapsed:.3f}s - parsed: {result.get('parsed')} - {text}")
+            # append per-case JSON line to processing.log for later inspection
+            try:
+                proc_entry = {
+                    'index': i,
+                    'status': status,
+                    'elapsed_s': round(elapsed, 3),
+                    'text': text,
+                    'parsed': result.get('parsed'),
+                    'gold': resultJson
+                }
+                with open('processing.log', 'a', encoding='utf-8') as flog:
+                    flog.write(json.dumps(proc_entry, ensure_ascii=False) + '\n')
+            except Exception:
+                pass
             if result["status"]:
                 arrSuccess.append(result)
             else:
@@ -1235,9 +1310,76 @@ def find_address(p:Path, debug=False, limit=None):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument('--debug', action='store_true', help='write detailed fail_debug.txt')
-    parser.add_argument('--limit', type=int, default=None, help='limit number of cases to run')
+    parser.add_argument('--debug', action='store_true', help='write detailed fail_debug.txt (used when running JSON)')
+    parser.add_argument('--limit', type=int, default=None, help='limit number of cases to run when processing JSON')
+    parser.add_argument('--json', action='store_true', help='process dataset JSON (if not set, run interactive input mode)')
     args = parser.parse_args()
-    find_address(JSON_PATH, debug=args.debug, limit=args.limit)
+
+    # Prepare mappings once for interactive or JSON runs
+    provinces = read_list(PROV_TXT)
+    districts = read_list(DIST_TXT)
+    wards = read_list(WARD_TXT)
+    mappings = build_mappings_from_json(JSON_PATH)
+    # precompute normalized maps and tokens to avoid rebuilding per-record
+    prov_map_pre = {remove_accents(p.lower()): p for p in provinces}
+    dist_map_pre = {remove_accents(d.lower()): d for d in districts}
+    ward_map_pre = {remove_accents(w.lower()): w for w in wards}
+    candidate_tokens_pre = build_candidate_tokens(prov_map_pre, dist_map_pre, ward_map_pre)
+    mappings['prov_map'] = prov_map_pre
+    mappings['dist_map'] = dist_map_pre
+    mappings['ward_map'] = ward_map_pre
+    mappings['candidate_tokens'] = candidate_tokens_pre
+
+    if args.json:
+        # Run dataset processing (same as previous default). Kept as an explicit flag so
+        # interactive usage is the default. If you want to run the old behavior, call
+        # with --json. Example reuse (kept here commented for quick copy/paste):
+        # find_address(JSON_PATH, debug=args.debug, limit=args.limit)
+        find_address(JSON_PATH, debug=args.debug, limit=args.limit)
+    else:
+        # Interactive mode (default): let user type addresses and see parsed output.
+        print('\nInteractive address parser. Type an address and press Enter.')
+        print("Commands: 'quit' or 'exit' to leave, ':runjson' to process dataset JSON (same as --json).\n")
+        # ensure processing.log exists (append mode will create it)
+        try:
+            with open('processing.log', 'a', encoding='utf-8') as _fl:
+                pass
+        except Exception:
+            pass
+        while True:
+            try:
+                text = input('Address (or command): ').strip()
+            except (EOFError, KeyboardInterrupt):
+                print('\nExiting interactive mode.')
+                break
+            if not text:
+                continue
+            low = text.lower()
+            if low in ('quit', 'exit'):
+                print('Goodbye.')
+                break
+            if text.strip() == ':runjson':
+                print('Processing dataset JSON...')
+                find_address(JSON_PATH, debug=args.debug, limit=args.limit)
+                continue
+            # parse single input using prepared mappings and time it
+            t0 = time.perf_counter()
+            parsed = parse_address(text, provinces, districts, wards, mappings=mappings)
+            t1 = time.perf_counter()
+            elapsed = t1 - t0
+            print(f"Parsed result: {parsed} - {elapsed:.3f}s")
+            # append to processing.log
+            try:
+                proc_entry = {
+                    'time': round(time.time(), 3),
+                    'text': text,
+                    'parsed': parsed,
+                    'elapsed_s': round(elapsed, 3)
+                }
+                with open('processing.log', 'a', encoding='utf-8') as flog:
+                    flog.write(json.dumps(proc_entry, ensure_ascii=False) + '\n')
+            except Exception:
+                pass
+
     end = time.time()
     print("Thời gian chạy:", end - start, "giây")

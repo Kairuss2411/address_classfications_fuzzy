@@ -15,6 +15,7 @@
 {'status': True, 'text': 'Xã Bồng Khê Huyện Con Cuông, Nghệ An', 'parsed': {'province': 'Nghệ An', 'district': 'Con Cuông', 'ward': 'Bồng Khê'}}
 {'status': True, 'text': 'Thôn 16 Cư Prông, Ea Kar, Đắk Lắk', 'parsed': {'province': 'Đắk Lắk', 'district': 'Ea Kar', 'ward': 'Cư Prông'}}
 {'status': True, 'text': 'Số 259/54/8, Tổ 28, KP1, Long Bình Tân, Biên Hòa, Đồng Nai.', 'parsed': {'province': 'Đồng Nai', 'district': 'Biên Hòa', 'ward': 'Long Bình Tân'}}
+{'status': True, 'text': 'Pháp Ngỡ, Vĩnh Hòa Vĩnh Lộc, Thanh Hóa', 'parsed': {'province': 'Thanh Hóa', 'district': 'Vĩnh Lộc', 'ward': 'Vĩnh Hòa'}}
 {'status': True, 'text': 'Thôn Chua Bình Minh, Thanh Oai, Hà Nội', 'parsed': {'province': 'Hà Nội', 'district': 'Thanh Oai', 'ward': 'Bình Minh'}}
 {'status': True, 'text': 'Xóm 2, Hưng Mỹ, Hưng Nguyên, Nghệ An', 'parsed': {'province': 'Nghệ An', 'district': 'Hưng Nguyên', 'ward': 'Hưng Mỹ'}}
 {'status': True, 'text': 'Bương Hạ Nam, Quỳnh Ngọc Quỳnh Phụ, Thái Bình', 'parsed': {'province': 'Thái Bình', 'district': 'Quỳnh Phụ', 'ward': 'Quỳnh Ngọc'}}
@@ -38,6 +39,7 @@
 {'status': True, 'text': 'Chùa hà, Định Trung, Vĩnh Yên Vĩnh Phúc', 'parsed': {'province': 'Vĩnh Phúc', 'district': 'Vĩnh Yên', 'ward': 'Định Trung'}}
 {'status': True, 'text': 'Xã Lương Lỗ, Huyện Thanh Ba, Tỉnh Phú Thọ', 'parsed': {'province': 'Phú Thọ', 'district': 'Thanh Ba', 'ward': 'Lương Lỗ'}}
 {'status': True, 'text': 'Khang Thọ Hưng Hoằng Đức, Hoằng Hóa, Thanh Hóa', 'parsed': {'province': 'Thanh Hóa', 'district': 'Hoằng Hóa', 'ward': 'Hoằng Đức'}}
+{'status': True, 'text': 'Nam hải Nam trực - Nam định', 'parsed': {'province': 'Nam Định', 'district': 'Nam Trực', 'ward': 'Nam Hải'}}
 {'status': True, 'text': 'Mỹ Hòa xã Mỹ Long, H.Cai Lậy, Tiền Giang', 'parsed': {'province': 'Tiền Giang', 'district': 'Cai Lậy', 'ward': 'Mỹ Long'}}
 {'status': True, 'text': 'xã Minh Lãng, huyện Vũ Thư, tỉnh Thái Bình', 'parsed': {'province': 'Thái Bình', 'district': 'Vũ Thư', 'ward': 'Minh Lãng'}}
 {'status': True, 'text': 'Bộ Đầu Thống Nhất, Thường Tín, Hà Nội', 'parsed': {'province': 'Hà Nội', 'district': 'Thường Tín', 'ward': 'Thống Nhất'}}
@@ -62,6 +64,7 @@
 {'status': True, 'text': 'Số 43/7 Nguyễn Huệ, P.Sao Đỏ, TX.Chí Linh, Hải Dương', 'parsed': {'province': 'Hải Dương', 'district': 'Chí Linh', 'ward': 'Sao Đỏ'}}
 {'status': True, 'text': '24/98C, Phố Hữu Nghị Xuân Khanh, Sơn Tây, Hà Nội', 'parsed': {'province': 'Hà Nội', 'district': 'Sơn Tây', 'ward': 'Xuân Khanh'}}
 {'status': True, 'text': 'Tổ 2, Khu phố 2, Phường Long Thủy, Phước Long, Bình Phước.', 'parsed': {'province': 'Bình Phước', 'district': 'Phước Long', 'ward': 'Long Thủy'}}
+{'status': True, 'text': 'Ngọc Chi, Vĩnh Ngọc Đông Anh, Hà Nội', 'parsed': {'province': 'Hà Nội', 'district': 'Đông Anh', 'ward': 'Vĩnh Ngọc'}}
 {'status': True, 'text': 'Thạch Bình, Thạch Thành Thanh Hóa', 'parsed': {'province': 'Thanh Hóa', 'district': 'Thạch Thành', 'ward': 'Thạch Bình'}}
 {'status': True, 'text': 'Thôn Am, xã Xuân Hương, Lạng Giang, Bắc Giang.', 'parsed': {'province': 'Bắc Giang', 'district': 'Lạng Giang', 'ward': 'Xuân Hương'}}
 {'status': True, 'text': 'Số 7/Q3, KPI, Phường Long Bình Tân, Tp Biên Hoà, Đồng Nai.', 'parsed': {'province': 'Đồng Nai', 'district': 'Biên Hòa', 'ward': 'Long Bình Tân'}}
@@ -179,8 +182,6 @@
 {'status': True, 'text': ',  Mỹ Đức, HàNội', 'parsed': {'province': 'Hà Nội', 'district': 'Mỹ Đức', 'ward': None}}
 {'status': True, 'text': 'J,Huyệnđô Lương,Tỉnh Nghệ An', 'parsed': {'province': 'Nghệ An', 'district': 'Đô Lương', 'ward': None}}
 {'status': True, 'text': 'XTâm Thsắng Cư Jút TỉnhĐắk Nông', 'parsed': {'province': 'Đắk Nông', 'district': 'Cư Jút', 'ward': 'Tâm Thắng'}}
-{'status': True, 'text': 'Tích Sơn T.Phốvinh Yên t vĩnh phúc', 'parsed': {'province': 'Vĩnh Phúc', 'district': 'Vĩnh Yên', 'ward': 'Tích Sơn'}}
-{'status': True, 'text': 'X.Hòa Trị Huzyen hú Hoa TPhú Yên', 'parsed': {'province': 'Phú Yên', 'district': 'Phú Hoà', 'ward': 'Hòa Trị'}}
 {'status': True, 'text': ',H Krông Năng,Đắk Lắk', 'parsed': {'province': 'Đắk Lắk', 'district': 'Krông Năng', 'ward': None}}
 {'status': True, 'text': 'X. Bok Tới H Hoài Ân  Bìh Định', 'parsed': {'province': 'Bình Định', 'district': 'Hoài Ân', 'ward': 'Bok Tới'}}
 {'status': True, 'text': 'XTân Nghia  Di Linh Lâm ĐồnG', 'parsed': {'province': 'Lâm Đồng', 'district': 'Di Linh', 'ward': 'Tân Nghĩa'}}
@@ -233,7 +234,6 @@
 {'status': True, 'text': 'XHuy Hạ,  phù Yêu, T.Sơn La', 'parsed': {'province': 'Sơn La', 'district': 'Phù Yên', 'ward': 'Huy Hạ'}}
 {'status': True, 'text': 'TTr.Quỳnh Côi,HQuỳnh Phụ,TThai Bình', 'parsed': {'province': 'Thái Bình', 'district': 'Quỳnh Phụ', 'ward': 'Quỳnh Côi'}}
 {'status': True, 'text': ', Nam Đông,T. T.T.H', 'parsed': {'province': 'Thừa Thiên Huế', 'district': 'Nam Đông', 'ward': None}}
-{'status': True, 'text': ' Cam Nhân HuyệnYên Bình TYên Bái', 'parsed': {'province': 'Yên Bái', 'district': 'Yên Bình', 'ward': 'Cảm Nhân'}}
 {'status': True, 'text': 'Xã Ninh Sở, Huyện Thường Tin, T.Phà Nội', 'parsed': {'province': 'Hà Nội', 'district': 'Thường Tín', 'ward': 'Ninh Sở'}}
 {'status': True, 'text': 'X Đoàn đào,4 Phù Cừ,T.Hưng Yên', 'parsed': {'province': 'Hưng Yên', 'district': 'Phù Cừ', 'ward': 'Đoàn Đào'}}
 {'status': True, 'text': 'X. Hương Liên HuyệnHương Khê T Hà Tinh', 'parsed': {'province': 'Hà Tĩnh', 'district': 'Hương Khê', 'ward': 'Hương Liên'}}
